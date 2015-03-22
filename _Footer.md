@@ -1,1 +1,1 @@
-[[Home|]] | [[Anwender|user_de]] | [[Entwickler|dev_de]] 
+[[Home|]] | [[Anwender|Anwender]] | [[Entwickler|Entwickler]] 
