@@ -10,7 +10,7 @@ Das WLAN DL Protokoll der originalen WLANcroc Steuerung. Das hier ist nur die Zu
 * ln: (n=0 bis 7): damit wird der Pin n des Ports C am Mikrocontroller umgeschalten (an oder aus), für Licht usw.
 
 ## Sonstige Werte
-* 256 Stufen: 0 - 255
+* 256 Geschwindigkeits-Stufen: 0 - 255
 * 10 Rampen: (oder 11) 0-10 (oder 0-9)??
 
 ## Anwendung der Befehle
