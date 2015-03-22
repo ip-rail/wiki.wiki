@@ -6,8 +6,13 @@
 *[Schnaufi Firmware] (https://github.com/ip-rail-test/schnaufi-firmware/releases/latest)
 * Beschreibung
 
-### Empfohlene Hilfprogramme
+### Android Steuerung
 
+
+### Empfohlene Hilfprogramme
+* x
+* y
+* z
 
 ## Anleitungen für den Zusammenbau
 * Einbau Basiskomponenten
