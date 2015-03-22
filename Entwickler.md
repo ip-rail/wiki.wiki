@@ -16,9 +16,9 @@
 * ULN2803 Adapterboard P017B
 
 ## andere verwendbare Module
- Spannungswandler
- Strom Sensoren
- WLAN Module
+* Spannungswandler
+* Strom Sensoren
+* WLAN Module
 
 # Software
 ## [Lok Firmware UC02 ATMega2561] (https://github.com/ip-rail-test/schnaufi-firmware)
