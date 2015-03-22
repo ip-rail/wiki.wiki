@@ -20,7 +20,7 @@ Die Befehle können zu sinnvollen Gruppen zusammengefaßt werden, die dann zusam
 * i19 muss als erster Befehl nach Verbindungsaufbau gesendet werden, sonst funktioniert die Steuerung nicht (in der Terminalkonfiguration ist "i19 1" zu sehen
 * v0 r9  NOTSTOP bei WLAN_DL (anderswo ist wieder "b" zu sehen)
 * Rampe r1: abrupte Änderung, r16000 ganz langsame Änderung
-* Nach dem Start arbeitet die Lok-Software im NET-IO- Output Mode. Dabei wird der empfangene Befehl an NETIO zurückgesendet (das wurde von NET-IO verlangt). Durch das Senden des Zeichens "*" kann man in den alten Modus umschalten, in dem Debug-Informationen ausgegeben werden. Durch ein weiteres Senden von "*" kommt man wieder in den NET-IO Modus und so weiter.
+* Nach dem Start arbeitet die Lok-Software im NET-IO- Output Mode. Dabei wird der empfangene Befehl an NETIO zurückgesendet (das wurde von NET-IO verlangt). Durch das Senden des Zeichens "\*" kann man in den alten Modus umschalten, in dem Debug-Informationen ausgegeben werden. Durch ein weiteres Senden von "\*" kommt man wieder in den NET-IO Modus und so weiter.
 * Befehle müssen mit "\n" (0d hex) abgeschlossen werden (ist wg. NetIO jetzt so eingestellt). Früher wurde \r verwendet.
 
 
