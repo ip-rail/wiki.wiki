@@ -3,5 +3,11 @@
 Welcome to the ip-rail-test wiki. This is for testing purpose only!
 
 ## Worum geht's?
+
+### Kurzform
+WLAN Gartenbahn-Steuerung im Selbstbau
+
+### Langform
+
 Das "ip-rail-test" Wiki dokumentiert das open-source basierende Nachfolgeprojekt zu "WLANcroc", einem Selbstbau-Projekt für eine WLAN Gartenbahn-Steuerung, das von Karl Grote ins Leben gerufen und durchgeführt wurde. WLANcroc wurde bisher nicht fertiggestellt. Es existiert allerdings eine darauf aufbauende kommerzielle Variante von [Train Line Gartenbahnen] (http://www.train-line45.de/).
 
