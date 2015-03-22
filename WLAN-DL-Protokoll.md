@@ -4,7 +4,7 @@ Das WLAN DL Protokoll der originalen WLANcroc Steuerung. Das hier ist nur die Zu
 
 * v255: VORWÄRTS auf Stufe 255
 * r255: die Motoren beschleunigen rückwärts auf Stufe 255
-* b: Bremsen (also STOP)
+* b: Bremsen (also STOP). Dafür kann aber auch v0 verwendet werden.
 * r3: r steht nun für eine ausgewählte Rampe ("Steilheit" der Beschleunigung)
 * h200: ~200* (1/100) Sekunden (= ~ 2 Sekunden) in dem vorherigen Zustand (bestimmt durch den Befehl von zuvor) "verharrt" (="WARTEPHASE")
 * ln: (n=0 bis 7): damit wird der Pin n des Ports C am Mikrocontroller umgeschalten (an oder aus), für Licht usw.
