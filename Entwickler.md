@@ -1,7 +1,7 @@
 Übersicht für Entwickler
 
 # Allgemeines
-* Wie kann ich mitarbeiten
+* Wie kann ich mitarbeiten, was muss ich beachten
 
 # Hardware Komponenten
 
