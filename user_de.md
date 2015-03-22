@@ -9,7 +9,7 @@
 ## Software
 
 ### Schnaufi Firmware
-* [Download der neuesten Version] (https://github.com/ip-rail-test/schnaufi-firmware/releases/latest)
+* [Download der neuesten Version] (https://github.com/ip-rail-test/schnaufi-firmware/releases/download/v1.0/schnaufi.hex)
 * Beschreibung
 
 ### Android Steuerung
