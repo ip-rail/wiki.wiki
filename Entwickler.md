@@ -1,5 +1,8 @@
 Übersicht für Entwickler
 
+# Allgemeines
+* Wie kann ich mitarbeiten
+
 # Hardware Komponenten
 
 ## Original WLANcroc Module
@@ -11,6 +14,11 @@
 * StepDown Modul PDC02
 * Spannungsreglermodul 5V ldo02
 * ULN2803 Adapterboard P017B
+
+## andere verwendbare Module
+ Spannungswandler
+ Strom Sensoren
+ WLAN Module
 
 # Software
 ## [Lok Firmware UC02 ATMega2561] (https://github.com/ip-rail-test/schnaufi-firmware)
@@ -24,3 +32,4 @@
 
 ## Lok Software Android
 * Download
+
