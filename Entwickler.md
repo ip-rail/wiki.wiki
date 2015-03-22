@@ -1,8 +1,8 @@
-# Übersicht für Entwickler
+Übersicht für Entwickler
 
-## Hardware Komponenten
+# Hardware Komponenten
 
-### Original WLANcroc Module
+## Original WLANcroc Module
 
 * Mikrocontrollermodul UC02 (ATMega2561)
 * WLANmodul Wiznet Wiz610wi mit Adapterboard
@@ -12,15 +12,15 @@
 * Spannungsreglermodul 5V ldo02
 * ULN2803 Adapterboard P017B
 
-## Software
-### [Lok Firmware UC02 ATMega2561] (https://github.com/ip-rail-test/schnaufi-firmware)
+# Software
+## [Lok Firmware UC02 ATMega2561] (https://github.com/ip-rail-test/schnaufi-firmware)
 * [Download] (https://github.com/ip-rail-test/schnaufi-firmware/releases/latest)
 
-### Lok Firmware ATMega328
+## Lok Firmware ATMega328
 * Download
 
-### Steuerung Android
+## Steuerung Android
 * Download
 
-### Lok Software Android
+## Lok Software Android
 * Download
