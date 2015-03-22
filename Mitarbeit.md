@@ -6,5 +6,5 @@
 * nur eigenes Material einstellen (keine fremden Bilder, außer die Lizenz gestattet es und Bedingungen werden beachtet).
 * auf Datenblätter, Software usw. nur Links setzen!!
 
-[ ] blabla1
-[x] bla bla2
+- [ ] blabla1
+- [x] bla bla2
