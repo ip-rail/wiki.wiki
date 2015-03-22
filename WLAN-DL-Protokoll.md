@@ -1,4 +1,4 @@
-Das WLAN DL Protokoll der originalen WLANcroc Steuerung. Das hier ist nur die Zusammenfassung der in den beteiligten Foren veröffentlichten Informationen, aber keine vollständige oder offizielle Auflistung! Das Protokoll wird daher im Nachfolgeprojekt nicht verwendet. Ausnahme: Die Steuerungsprogramme können natürlich muktiprotokollfähig gemacht werden, sodass man auch Original-WLANcroc-System damit steuern kann.
+Das WLAN DL Protokoll der originalen WLANcroc Steuerung. Das hier ist nur die Zusammenfassung der in den beteiligten Foren veröffentlichten Informationen, aber keine vollständige oder offizielle Auflistung! Das Protokoll wird daher im Nachfolgeprojekt nicht verwendet. Ausnahme: Die Steuerungsprogramme können natürlich multiprotokollfähig gemacht werden, sodass man auch Original-WLANcroc-System damit steuern kann.
 
 ## Befehle
 
