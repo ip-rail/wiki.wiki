@@ -1,5 +1,11 @@
 # Übersicht für Anwender
 
+## Anleitungen für den Zusammenbau
+* Vorbereitung
+* Einbau Basiskomponenten
+* Spannugnsversorgung
+* Licht
+
 ## Software
 
 ### Schnaufi Firmware
@@ -13,8 +19,3 @@
 * x
 * y
 * z
-
-## Anleitungen für den Zusammenbau
-* Einbau Basiskomponenten
-* Spannugnsversorgung
-* Licht
