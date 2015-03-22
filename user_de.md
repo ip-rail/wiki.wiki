@@ -3,8 +3,8 @@
 ## Software
 
 ### Schnaufi Firmware
-[Schnaufi Firmware] (https://github.com/ip-rail-test/schnaufi-firmware/releases/latest)
-Beschreibung
+*[Schnaufi Firmware] (https://github.com/ip-rail-test/schnaufi-firmware/releases/latest)
+* Beschreibung
 
 ### Empfohlene Hilfprogramme
 
