@@ -20,5 +20,3 @@ Mit der Firmware v1.2.5 wurde eine Möglichkeit geschaffen, softwaremäßig zwis
 1. Mode auf Client ändern: \<GO3>
 2. SSID: \<GSmeineRouterSSID> (danach ist ein neues <+++> fällig)
 3. WLAN-Security umstellen: zB. <GU7_4_2_0_0_meinWLANpasswort> (Datails siehe Handbuch bzw. [WIZ610wi_UG_Serial_Security_Configuration_V100E.pdf](http://wiznet.co.kr/UpLoad_Files/ReferenceFiles/WIZ610wi_UG_Serial_Security_Configuration_V100E.pdf)
-
-"<ATDT>"
