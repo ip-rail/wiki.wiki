@@ -8,7 +8,7 @@
 ## Original WLANcroc Module
 
 * Mikrocontrollermodul UC02 (ATMega2561)
-* WLANmodul Wiznet Wiz610wi mit Adapterboard
+* [[WLAN-Modul Wiznet Wiz610wi|WLANmodul-Wiznet-Wiz610wi]] mit Adapterboard
 * H-Brücke PHB01
 * Ledcontroller PCA9622 Adapterboard PLED01
 * StepDown Modul PDC02
