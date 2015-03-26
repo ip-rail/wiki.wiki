@@ -1,7 +1,7 @@
-Das großartigste WLAN-Modul der Welt
+Das ursprünglich WLAN-Modul des WLANcroc-Projekts
 
 # Infos
-* [Offiziellle Produktseite](http://www.wiznet.co.kr/Sub_Modules/en/product/Product_Detail.asp?cate1=&cate2=&cate3=&pid=1020)
+* [Offizielle Produktseite](http://www.wiznet.co.kr/Sub_Modules/en/product/Product_Detail.asp?cate1=&cate2=&cate3=&pid=1020)
 * [Firmware Update](http://www.wiznet.co.kr/Sub_Modules/en/product/product_detail.asp?Refid=729&page=1&cate1=&cate2=&cate3=&pid=1020&cType=2)
 
 # Kommandos für die Serielle Schnittstelle
