@@ -30,7 +30,7 @@
 ## Steuerung Android
 * Download
 
-## Lok Software Android
+## Lok Software Raspberry Pi
 * Download
 
 # Protokolle
