@@ -15,7 +15,7 @@
 ### Android Steuerung
 
 
-### Empfohlene Hilfprogramme
+### Empfohlene Hilfsprogramme
 * x
 * y
 * z
