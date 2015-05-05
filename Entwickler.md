@@ -16,9 +16,10 @@
 * ULN2803 Adapterboard P017B
 
 ## andere verwendbare Module
+* WLAN Module
 * Spannungswandler
 * Strom Sensoren
-* WLAN Module
+
 
 # Software
 ## [Lok Firmware UC02 ATMega2561] (https://github.com/ip-rail-test/schnaufi-firmware)
@@ -27,11 +28,12 @@
 ## Lok Firmware ATMega328
 * Download
 
+## Lok Software Raspberry Pi
+* Download
+
 ## Steuerung Android
 * Download
 
-## Lok Software Raspberry Pi
-* Download
 
 # Protokolle
 * [[WLAN-DL Protokoll|WLAN-DL-Protokoll]]
