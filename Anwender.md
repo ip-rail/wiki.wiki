@@ -3,7 +3,7 @@
 ## Anleitungen für den Zusammenbau
 * Vorbereitung
 * Einbau Basiskomponenten
-* Spannugnsversorgung
+* Spannungsversorgung
 * Licht
 
 ## Software
