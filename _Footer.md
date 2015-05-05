@@ -1,1 +1,1 @@
-[[Home|Home]] | [[Anwender|Anwender]] | [[Entwickler|Entwickler]] 
+[[Home|Home]] | [[Anleitungen|Anleitungen]] | [[Technische Dokumentationen|Technische Dokumentationen]] 
