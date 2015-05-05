@@ -1,21 +1,19 @@
-# Übersicht für Anwender
-
-## Anleitungen für den Zusammenbau
+# Anleitungen für den Zusammenbau
 * Vorbereitung
 * Einbau Basiskomponenten
 * Spannungsversorgung
 * Licht
 
-## Software
+# Software
 
-### Schnaufi Firmware
+## Schnaufi Firmware
 * [Download der neuesten Version] (https://github.com/ip-rail-test/schnaufi-firmware/releases/download/v1.0/schnaufi.hex)
 * Beschreibung
 
-### Android Steuerung
+## Android Steuerung
 
 
-### Empfohlene Hilfsprogramme
+## Empfohlene Hilfsprogramme
 * x
 * y
 * z
