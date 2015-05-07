@@ -7,6 +7,14 @@ Das PLED01 ist ein Breakout-Board für den LED-Treiber IC NXP PCA9622. Das Modul
 * [Modul Handbuch](http://www.shop.display3000.com/media/docs/manual-pled01---de-1.0.pdf)
 * PCA9622 [Datenblatt] (http://www.nxp.com/documents/data_sheet/PCA9622.pdf)
 
+* [[Übersicht Funktionen|PLED01 Funktionen]]
+* [[PLED01 anschließen|PLED01 Anschluss]]
+* [[PLED01 Steuerung per i2cset|PLED01 Steuerung per i2cset]]
+* [[PLED01 Steuerung per Python|PLED01 Steuerung per Python]]
+* [[PLED01 Steuerung per C Programm|PLED01 Steuerung per C Programm]]
+
+
+
 ## Anschluss
 Der PCA9622 kann mit 3,3V oder 5V betrieben werden (sowohl Versorgungsspannung des Chips, als auch Logik-Signale wie i2c). Das Modul kann somit am Raspberry Pi (3,3V) und am ATMega mit 5V Versorgung betrieben werden. Die LED-Spannugn darf max. 40V betragen. 
 
