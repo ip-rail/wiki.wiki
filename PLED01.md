@@ -3,10 +3,12 @@
 
 Das PLED01 ist ein Breakout-Board für den LED-Treiber IC NXP PCA9622. Das Modul stammt von Display3000.
 
+## Externe Infos
 * [Display 3000 Produktseite](http://www.shop.display3000.com/elektronikmodule/h-bruecken-_-treiber/i_c-16-kanal-led-treibermodul-fuer-bis-zu-~-300-le.html)
 * [Modul Handbuch](http://www.shop.display3000.com/media/docs/manual-pled01---de-1.0.pdf)
 * PCA9622 [Datenblatt] (http://www.nxp.com/documents/data_sheet/PCA9622.pdf)
 
+## Die Einzelheiten im Detail
 * [[Übersicht Funktionen|PLED01 Funktionen]]
 * [[PLED01 anschließen|PLED01 Anschluss]]
 * [[PLED01 Steuerung per i2cset|PLED01 Steuerung per i2cset]]
