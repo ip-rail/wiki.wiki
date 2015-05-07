@@ -46,7 +46,7 @@ Die Steuerung des LED-Controllers mit den i2c-tools in der Shell ist zwar nett, 
 
 ## Anwendungsbeispiel
 
-Eine Beispiel für die Steuerung per Python sind die Scripts aus der [WIFI-LED-Christmas-tree-installation](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/tree/master/raspi-python-scripts)
+Eine Beispiel für die Steuerung per Python sind die Scripts aus der [WIFI-LED-Christmas-tree-installation](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation)
 
 Das Python-Script ledserver.py funktioniert als Server im Netzwerk (tcp) und nimmt über LAN oder WLAN Steuerungsbefehle entgegen. Das Script wird beim Systemstart gestartet - mit "root"-Rechten. Das ist zwar nicht perfekt, aber wer das hacken will, soll es tun. Die Weihnachtsbeleuchtung hat ihr eigenes, abgeschottetes Netzwerk.
 
