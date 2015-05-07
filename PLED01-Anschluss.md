@@ -4,7 +4,7 @@ Der PCA9622 kann mit 3,3V oder 5V betrieben werden (sowohl Versorgungsspannung d
 
 ## Anschluss an Raspberry Pi
 
-Wenn die Spannungsversorgung für das Raspberry Pi und das LED-Modul sichergestellt ist, wird es Zeit, sich um den I2C-Bus zu kümmern. Die Signale SDA, SCL und GND vom Raspberry GPIO Port müssen mit dem LED-Controller-Modul verbunden werden.
+Wenn die Spannungsversorgung für das Raspberry Pi und den LED-Controller sichergestellt ist, wird das LED-Controller Modul über den I2C-Bus and das Raspbery Pi angeschlossen. Die Signale SDA, SCL und GND vom Raspberry GPIO Port müssen mit dem LED-Controller-Modul verbunden werden.
 
 Im [Raspberry Pi Wiki](http://elinux.org/Rpi_Low-level_peripherals#General_Purpose_Input.2FOutput_.28GPIO.29) ist zu sehen, wie man das Raspberry Pi mit dem LED-Controller verbindet. Zu beachten ist dabei, dass in der Revision 2 des Raspberry Pi Boards hier der I2C-Bus Nummer 1 zu finden ist, auf den älteren Boards aber I2C-Bus Nummer 0. Das ist später für die Ansteuerung durch die Software wichtig.
 
@@ -13,12 +13,12 @@ Im [Raspberry Pi Wiki](http://elinux.org/Rpi_Low-level_peripherals#General_Purpo
 ------| -------------------------------------
 | SDA | SD die Datenleitung |
 | SCL | SC der Takt |
-| GND | Gn die gemeinsame Masse |
+| GND | Gn oder - die gemeinsame Masse |
 
 * "+" wird mit den eigens bereitgestellten 3,3V verbunden.
 * "Oe" sollte wie erwähnt auf Masse hängen, wenn man damit nichts anderes vor hat.
 
-+, Gn, SD, SC und Oe sind am LED-Modul doppelt vorhanden, sodass man hier sofort weitere LED-Module anschließen könnte.
++, Gn (an einer stelle auch als - (Minus) bezeichnet), SD, SC und Oe sind am LED-Modul doppelt vorhanden, sodass man hier sofort weitere LED-Module anschließen könnte.
 
 ![LED-Controller](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/blob/master/pics/bild2-2.jpg)
 
