@@ -1,8 +1,9 @@
 Das ursprünglich WLAN-Modul des WLANcroc-Projekts
 
 # Externe Infos
-* [Offizielle Produktseite](http://www.wiznet.co.kr/Sub_Modules/en/product/Product_Detail.asp?cate1=&cate2=&cate3=&pid=1020)
-* [Firmware Update](http://www.wiznet.co.kr/Sub_Modules/en/product/product_detail.asp?Refid=729&page=1&cate1=&cate2=&cate3=&pid=1020&cType=2)
+* [Offizielle Produktseite](http://old.wiznet.co.kr/Sub_Modules/en/product/Product_Detail.asp?cate1=&cate2=&cate3=&pid=1020)
+* [Firmware Update](http://old.wiznet.co.kr/Sub_Modules/en/product/product_detail.asp?Refid=729&page=1&cate1=&cate2=&cate3=&pid=1020&cType=2)
+* ACHTUNG: Auf der aktuellen Website des Herstellers sind keine Informationen oder Downloads zum Wiz610wi mehr zu finden. Die [alte Website](http://old.wiznet.co.kr) war beim letzten Check noch online. Das wird aber vermutlich nicht ewig so bleiben!
 
 # Kommandos für die Serielle Schnittstelle
 
