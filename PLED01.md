@@ -20,4 +20,4 @@ Das PLED01 ist ein Breakout-Board für den LED-Treiber IC NXP PCA9622. Das Modul
 In den folgenden Links ist schön beschrieben, wie man I2C im Raspbian-Linux aktiviert:
 * http://quick2wire.com/articles/physical-python-part-1/ 
 * https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi/configuring-your-pi-for-i2c
-* Das Paket i2c-tools muss installiert werden `apt-get install i2c-tools`
+* Das Paket i2c-tools muss installiert werden: `apt-get install i2c-tools`
