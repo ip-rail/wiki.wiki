@@ -55,4 +55,4 @@ Das Python-Script ledserver.py funktioniert als Server im Netzwerk (tcp) und nim
 | [ledserver.py](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/blob/master/raspi-python-scripts/ledserver.py) | Hauptprogramm mit dem tcp-Socket, command-parsing |
 | [ledconfig.py](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/blob/master/raspi-python-scripts/ledconfig.py) | Konfig-File |
 | [ledfx.py](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/blob/master/raspi-python-scripts/ledfx.py) | Licht-Effekte |
-| (ledudp.py)(https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/blob/master/raspi-python-scripts/ledudp.py) | Auto-Discovery über udp |
+| [ledudp.py](https://github.com/silmunc1916/WIFI-LED-Christmas-tree-installation/blob/master/raspi-python-scripts/ledudp.py) | Auto-Discovery über udp |
