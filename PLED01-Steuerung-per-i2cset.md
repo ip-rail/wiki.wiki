@@ -1,5 +1,3 @@
-# Steuerung per i2cset
-
 Die bereits installierten i2c-tools bieten 2 Befehle, um lesend und schreibend auf den LED-Controller zuzugreifen:
 
 * i2cget zum Auslesen der Einstellungen
