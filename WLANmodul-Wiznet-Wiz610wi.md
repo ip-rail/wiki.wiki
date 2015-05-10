@@ -1,14 +1,14 @@
-Das ursprünglich WLAN-Modul des WLANcroc-Projekts
+Das ursprünglich WLAN-Modul des WLANcroc-Projekts. Das in Adapterboard P021 ist von [Display3000](http://www.shop.display3000.com/)
 
 # Externe Infos
-* [Offizielle Produktseite](http://old.wiznet.co.kr/Sub_Modules/en/product/Product_Detail.asp?cate1=&cate2=&cate3=&pid=1020)
-* [Firmware Update](http://old.wiznet.co.kr/Sub_Modules/en/product/product_detail.asp?Refid=729&page=1&cate1=&cate2=&cate3=&pid=1020&cType=2)
+* [Offizielle Produktseite Wiznet](http://old.wiznet.co.kr/Sub_Modules/en/product/Product_Detail.asp?cate1=&cate2=&cate3=&pid=1020)
+* [Firmware Update Wiznet](http://old.wiznet.co.kr/Sub_Modules/en/product/product_detail.asp?Refid=729&page=1&cate1=&cate2=&cate3=&pid=1020&cType=2)
 * ACHTUNG: Auf der aktuellen Website des Herstellers sind keine Informationen oder Downloads zum Wiz610wi mehr zu finden. Die [alte Website](http://old.wiznet.co.kr) war beim letzten Check noch online. Das wird aber vermutlich nicht ewig so bleiben!
+* [Display 3000 Produktseite wiz610wi + Adapterboard] (http://www.shop.display3000.com/elektronikmodule/wiznet-wiz610wi-wlan-wifi-adapterplatine.html)
+* [Modul Handbuch - gekürzte Version] (http://www.shop.display3000.com/media/docs/manual-p021-wiz610.pdf)
+#Ansteuerung (das vollständige Handbuch gibt es nur für Käufer)
 
-
-#Ansteuerung
-
-* HW_Trigger: Umschaltung Daten / Konfigurationsmodus (funktioniert mit der neuesten Firmware aber auch per Software-Umschaltung)
+* HW_Trigger: Umschaltung Daten / Konfigurationsmodus (funktioniert mit der neuesten Firmware aber auch per Software-Umschaltung). Das HW_Trigger Signal ist auf allen Varianten des Adapterboards mit einem Pullup-Widerstand auf HIGH gelegt. Daher muss das Signal nicht verbunden werden.
 
 * RESET: ist kein echter Reset! Der Pin hat 2 Funktionen: ein kurzer HIGH-Impuls soll das Modul überreden, einen Neustart durchzuführen. Dauert der IMPULS > 3 Sekunden, wird ein "Factory Reset" ausgeführt - also ein Rücksetzen auf die Standardeinstellungen - das vom MC aus auszuführen, ist wenig sinnvoll (dann ist ohnehin eine komplette Neukonfiguration fällig, das will man ungern “im Feld” machen). Reagiert das Wiznet-Modul noch, kann es über den ”<WR>” Befehl neu gestartet werden. Reagiert es nicht mehr, muss man ihm ohnehin die Versorgung kappen, da es die Reset-Anforderung nicht mehr ausführen kann. Angesichte dessen und des zickigen Startverhaltens sollte man das Wiznet gleich extra vom MC aus über einen kleinen FET einschalten, dann hätte man das Modul ein bisschen besser im Griff.
 
