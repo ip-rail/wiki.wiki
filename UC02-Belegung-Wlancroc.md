@@ -3,6 +3,11 @@ ACHTUNG: Die Belegung für WLANcroc ist veraltet und wird so wohl nicht mehr verw
 
 ##Port B
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
 | Pin  | Funktion | Verwendung          |
 | --------------- | ------------------- |
 | PB4  | OC2A     | PWM Motor H-Brücke2 |
