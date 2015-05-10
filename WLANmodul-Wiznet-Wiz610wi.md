@@ -5,8 +5,8 @@ Das ursprünglich WLAN-Modul des WLANcroc-Projekts. Das in Adapterboard P021 ist
 * [Firmware Update Wiznet](http://old.wiznet.co.kr/Sub_Modules/en/product/product_detail.asp?Refid=729&page=1&cate1=&cate2=&cate3=&pid=1020&cType=2)
 * ACHTUNG: Auf der aktuellen Website des Herstellers sind keine Informationen oder Downloads zum Wiz610wi mehr zu finden. Die [alte Website](http://old.wiznet.co.kr) war beim letzten Check noch online. Das wird aber vermutlich nicht ewig so bleiben!
 * [Display 3000 Produktseite wiz610wi + Adapterboard] (http://www.shop.display3000.com/elektronikmodule/wiznet-wiz610wi-wlan-wifi-adapterplatine.html)
-* [Modul Handbuch - gekürzte Version] (http://www.shop.display3000.com/media/docs/manual-p021-wiz610.pdf)
-#Ansteuerung (das vollständige Handbuch gibt es nur für Käufer)
+* [Modul Handbuch - gekürzte Version] (http://www.shop.display3000.com/media/docs/manual-p021-wiz610.pdf) (das vollständige Handbuch gibt es nur für Käufer)
+#Ansteuerung 
 
 * HW_Trigger: Umschaltung Daten / Konfigurationsmodus (funktioniert mit der neuesten Firmware aber auch per Software-Umschaltung). Das HW_Trigger Signal ist auf allen Varianten des Adapterboards mit einem Pullup-Widerstand auf HIGH gelegt. Daher muss das Signal nicht verbunden werden.
 
