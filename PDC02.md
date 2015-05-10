@@ -6,7 +6,7 @@ Das PDC02 Modul ist ein Spannungsregler (Schaltregler, Step Down) von [Display30
 | --------------------- | ------------ | ------------ |
 | Eingangsspannung      | 4,5V bis 42V | 4,5V bis 25V |
 | Ausgangsspannung      | 1,3V bis 40V | 1,3V bis 21V |
-| Ausgangsstrom maximal |  3A                         |
+| Ausgangsstrom maximal | 3A           | 3A           |
 
 
 ## Externe Infos
