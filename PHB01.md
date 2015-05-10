@@ -1,6 +1,6 @@
 #H-Brücken-Modul PHB01
 
-Das H-Brücken-Modul ist für die Steuerung der Lok-Motoren zuständig. Das Modul existiert in 2 Varianten mit unterschiedlichen Eigenschaften
+Das H-Brücken-Modul von [Display3000](http://www.shop.display3000.com/) ist für die Steuerung der Lok-Motoren zuständig. Das Modul existiert in 2 Varianten mit unterschiedlichen Eigenschaften
 
 | Name    | Versorgungsspannugn max | Dauerstrom max | Anlaufstrom max
 | --------| ------------- | --------- | --------- |
