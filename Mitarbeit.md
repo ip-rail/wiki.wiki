@@ -13,3 +13,7 @@ Markdown ist eine einfache Möglichkeit, simple Texte mithilfe von einigen Sonde
 * [Mastering Markdown] (https://guides.github.com/features/mastering-markdown/)
 * [Markdown Grundlagen] (https://help.github.com/articles/markdown-basics/)
 * [GitHub-spezifische Markdown Erweiterungen] (https://help.github.com/articles/github-flavored-markdown/)
+
+## Bilder
+* Bilder kommen unter https://github.com/ip-rail/wiki ins Verzeichnis images. Bei Bedarf können Unterverzeichnisse verwendet werden.
+* Bilder können leider nur mit dem GitHub-Client (oder git Kommandos in der Shell) online gestellt werden. Wenn jemand ausschließlich über die Website arbeiten will, ist es aber [über einen Umweg](http://solutionoptimist.com/2013/12/28/awesome-github-tricks/) doch möglich, Bilder online zu bekommen (allerdings nicht ins images-Verzeichnis).
