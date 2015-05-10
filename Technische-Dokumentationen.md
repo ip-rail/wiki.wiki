@@ -6,13 +6,13 @@
 
 ## Original WLANcroc Module
 
-* Mikrocontrollermodul UC02 (ATMega2561)
+* [[Mikrocontrollermodul UC02 (ATMega2561)|UC02]]
 * [[WLAN-Modul Wiznet Wiz610wi|WLANmodul-Wiznet-Wiz610wi]] mit Adapterboard
-* H-Brücke PHB01
+* [[H-Brückenmodul PHB01|PHB01]]
 * [[Ledcontroller PCA9622 Adapterboard PLED01|PLED01]]
-* StepDown Modul PDC02
-* Spannungsreglermodul 5V ldo02
-* ULN2803 Adapterboard P017B
+* [[Schaltregler Modul PDC02|PDC02]]
+* [[Spannungsregler Modul 5V PLDO02|]]
+* [[ULN2803 Adapterboard P017B|P017B]]
 
 ## andere verwendbare Module
 * WLAN Module
@@ -21,8 +21,8 @@
 
 
 # Software
-## [Lok Firmware UC02 ATMega2561] (https://github.com/ip-rail-test/schnaufi-firmware)
-* [Download] (https://github.com/ip-rail-test/schnaufi-firmware/releases/latest)
+## [Lok Firmware UC02 ATMega2561] (https://github.com/ip-rail/schnaufi-firmware)
+* [Download] (https://github.com/ip-rail/schnaufi-firmware/releases/latest)
 
 ## Lok Firmware ATMega328
 * Download

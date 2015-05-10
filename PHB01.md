@@ -1,0 +1,20 @@
+#H-Brücken-Modul PHB01
+
+Das H-Brücken-Modul ist für die Steuerung der Lok-Motoren zuständig. Das Modul existiert in 2 Varianten mit unterschiedlichen Eigenschaften
+
+| Name    | Versorgungsspannugn max | Dauerstrom max | Anlaufstrom max
+| --------| ------------- | --------- | --------- |
+| PHB01a  | 30V           | 15A (21A) | 170A      |
+| PHB01b  | 40V           | 12A (18A) | 140A      |
+
+
+## Externe Infos
+* [Display 3000 Produktseite PHB01a](http://www.shop.display3000.com/elektronikmodule/h-bruecken-_-treiber/h-bruecke-30v-21a_motorsteuerung.html)
+* [Display 3000 Produktseite PHB01b](http://www.shop.display3000.com/elektronikmodule/h-bruecken-_-treiber/h-bruecke-40v-18a_motorsteuerung.html)
+* [Modul Handbuch](http://www.shop.display3000.com/media/docs/manual-phb01-02_v2.01.pdf)
+
+
+## Anschluss
+
+
+

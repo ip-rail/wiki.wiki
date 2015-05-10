@@ -5,6 +5,17 @@ Das ursprünglich WLAN-Modul des WLANcroc-Projekts
 * [Firmware Update](http://old.wiznet.co.kr/Sub_Modules/en/product/product_detail.asp?Refid=729&page=1&cate1=&cate2=&cate3=&pid=1020&cType=2)
 * ACHTUNG: Auf der aktuellen Website des Herstellers sind keine Informationen oder Downloads zum Wiz610wi mehr zu finden. Die [alte Website](http://old.wiznet.co.kr) war beim letzten Check noch online. Das wird aber vermutlich nicht ewig so bleiben!
 
+
+#Ansteuerung
+
+* HW_Trigger: Umschaltung Daten / Konfigurationsmodus (funktioniert mit der neuesten Firmware aber auch per Software-Umschaltung)
+
+* RESET: ist kein echter Reset! Der Pin hat 2 Funktionen: ein kurzer HIGH-Impuls soll das Modul überreden, einen Neustart durchzuführen. Dauert der IMPULS > 3 Sekunden, wird ein "Factory Reset" ausgeführt - also ein Rücksetzen auf die Standardeinstellungen - das vom MC aus auszuführen, ist wenig sinnvoll (dann ist ohnehin eine komplette Neukonfiguration fällig, das will man ungern “im Feld” machen). Reagiert das Wiznet-Modul noch, kann es über den ”<WR>” Befehl neu gestartet werden. Reagiert es nicht mehr, muss man ihm ohnehin die Versorgung kappen, da es die Reset-Anforderung nicht mehr ausführen kann. Angesichte dessen und des zickigen Startverhaltens sollte man das Wiznet gleich extra vom MC aus über einen kleinen FET einschalten, dann hätte man das Modul ein bisschen besser im Griff.
+
+Die beiden Wiznet-Funktionen müssen also nicht verdrahtet werden.
+
+
+
 # Kommandos für die Serielle Schnittstelle
 
 ## S/W Trigger Function
