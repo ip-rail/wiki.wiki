@@ -5,7 +5,7 @@ Die Dauerbelastung des gesamten Chips ist in der Praxis jedoch niedriger anzuset
 Je mehr Kanäle gleichzeitig dauerhaft Strom aufnehmen, desto niedriger ist die zulässige
 Stromaufnahme des einzelnen Kanals, um den Chip nicht zu beschädigen. 
 Bspw. bei gleichzeitig 2 Kanälen sind je 480mA dauerhaft, bei 4 Kanälen sind je ca. 260 mA dauerhaft und bei 
-8 Kanälen sind je ca. 130mA dauerhaft zulässig,
+8 Kanälen sind je ca. 130mA dauerhaft zulässig.
 
 Anschaltung:
 Die Eingänge (0-7) werden an den Mikrocontroller bspw. Atmega 2561 angeschlossen. 
