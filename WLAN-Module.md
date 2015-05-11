@@ -15,7 +15,7 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 
 <tr>
 <th> Pin </th>
-<th> Description
+<th> Beschreibung
 </th></tr>
 <tr>
 <td> VCC, GND* </td>
@@ -32,14 +32,6 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 <tr>
 <td> CH_PD  </td>
 <td> Chip select on high TTL, should be set for both mode
-</td></tr>
-<tr>
-<td> GPIO0 </td>
-<td> set to low TTL for flash mode
-</td></tr>
-<tr>
-<td> GPIO 15 </td>
-<td> should be low TTL on start
 </td></tr>
 <tr>
 <td> GPIO 2 </td>
