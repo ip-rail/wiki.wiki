@@ -16,7 +16,7 @@
 
 ## andere verwendbare Module
 * [WLAN Module](https://github.com/ip-rail/wiki/wiki/WLAN-Module)
-* Spannungswandler
+* Spannungsregler
 * Strom Sensoren
 
 
