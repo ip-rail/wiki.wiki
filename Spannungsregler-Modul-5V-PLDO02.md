@@ -4,7 +4,7 @@ Das PLDO02 Modul ist ein Spannungsregler (Schaltregler, Step Down) von [Display3
 
 Es regelt eine mögliche Eingangspannung von 5,5 - 17,0V, (kurzfristig bis 30,0 V)
 auf eine Ausgangsspannung von 5,0 Volt.
-Die zulässige Stromstärke ist max. 1,5 Ampere.
+Die zulässige Stromstärke darf am Ausgang max. 1,5 Ampere betragen.
 
 ## Externe Infos
 
