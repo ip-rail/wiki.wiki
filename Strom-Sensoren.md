@@ -5,7 +5,7 @@ Häufig werden zur Strommessung auf bastlerfreundlichen Trägerboards die Chips 
 Je nach Chip Ausführung sind Stromstärken von 5A (ACS712 5A) bis zu 20A (ACS712-20 20A) messbar.
 Die Ausgabe erfolgt an einem analogen Ausgang.
 
-* [ACS712 Datenblatt](www.allegromicro.com/)
+* ACS712 Datenblatt
 
 Suchbegriffe bei ebay (Beispiele):
 ACS712 5A Range Current Sensor Stromsensor Module
