@@ -1,4 +1,4 @@
-# Spannungsregler
+# Spannungsregler LM2596, 3 Ampere
 
 Insbesondere auf ebay werden eine Vielzahl von unterschiedlichen Schaltreglern angeboten.
 Sehr häufig basieren diese auf dem Chip TI LM2596.
@@ -13,3 +13,16 @@ Mit den Begriffen: LM2596, DC-DC, Step-Down, Schaltregler, Power Supply Modul, W
 Suchbeispiele:
 LM2596 DC-DC Step Down Spannungswandler Schaltregler + LED Spannungsanzeige
 DC-DC Wandler einstellbar 4,5-30V 12A Spannungswandler Step down Converter SA
+
+# Spannungsregler XL4005 / XL4015 , 5 Ampere
+
+Etwas mehr Leistung bieten die Spannungsregler XL4005 und XL015 von XLSemi.
+Auch diese findet man bei ebay in verschiedener Ausstattung.
+
+* [Datenblatt XL4005](http://www.xlsemi.com/datasheet/XL4005%20datasheet.pdf)
+
+Die Eingangsspannung ist variabel von 5,0 bis 32,0V Volt runter regelbar auf Ausgangsspannungen von 0,8 bis 30,0V bei einer Stromstärke von max. 5,0 Ampere.
+
+* [Datenblatt XL4005](http://www.xlsemi.com/datasheet/XL4015%20datasheet.pdf)
+
+Die Eingangsspannung ist variabel von 8,0 bis 36,0V Volt runter regelbar auf Ausgangsspannungen von 1,25 bis 32,0V bei einer Stromstärke von max. 5,0 Ampere.
