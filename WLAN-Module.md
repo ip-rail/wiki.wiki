@@ -11,9 +11,9 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 * [Informative Anwenderseite](https://nurdspace.nl/ESP8266)
 
 ## Ansteuerung
-* Voreingestellte Baud rate: 57.600 
+* Voreingestellte Baudrate: 57.600 
 * HW_Trigger: 
-* RESET: AT-Kommando: AT+RST 
+* RESET: RST ; AT-Kommando: AT+RST 
 
 ## Kommandos für die Serielle Schnittstelle
 S/W Trigger Function
@@ -21,12 +21,12 @@ S/W Trigger Function
 
 ### Umschaltung Client -> AP
 
-1. Mode auf AP ändern: \<2> AT-Kommando: AT+CWMODE=\<2>
+1. Mode auf AP ändern: \<2> ; AT-Kommando: AT+CWMODE=\<2>
 1. SSID ändern: \<meineESP8266SSID>
-   AT-Kommando: AT+CWSAP=\<meineESP8266SSID>
+   ; AT-Kommando: AT+CWSAP=\<meineESP8266SSID>
 
 ### Umschaltung AP -> Client
 
-1. Mode auf Client ändern: \<1>           AT-Kommando: AT+CWMODE=\<1>
-1. SSID: \<meineESP8266SSIDD>             AT-Kommando: AT+CWSAP=\<ssid>
+1. Mode auf Client ändern: \<1>          ; AT-Kommando: AT+CWMODE=\<1>
+1. SSID: \<meineESP8266SSIDD>            ; AT-Kommando: AT+CWSAP=\<meineESP8266SSIDD>
 1. WLAN-Security umstellen: zB. (Details siehe AT Commands).
