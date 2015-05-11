@@ -12,7 +12,8 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 
 ## Ansteuerung
 * HW_Trigger: 
-* RESET: 
+* RESET:
+
 ## Kommandos für die Serielle Schnittstelle
 S/W Trigger Function
 ## Umschaltung zwischen Client- und AP-Modus
