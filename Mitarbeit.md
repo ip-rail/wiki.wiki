@@ -1,6 +1,7 @@
 # Wie kann ich mitarbeiten?
 * [ein GitHub-Account wird benötigt] (https://github.com/join)
-* Info an einen der Verwalter (wie?)
+* Info an einen der Verwalter (wie?) für die Aufnahme in die Organisation ip-rail
+* Diskussion im [Gartenbahntechnik Forum](http://www.gartenbahntechnik.de/forum/)
 
 # Was muss ich beachten?
 * nur eigenes Material einstellen (keine fremden Bilder, außer die Lizenz gestattet es und Bedingungen werden beachtet).
@@ -15,7 +16,7 @@ Markdown ist eine einfache Möglichkeit, simple Texte mithilfe von einigen Sonde
 * [GitHub-spezifische Markdown Erweiterungen] (https://help.github.com/articles/github-flavored-markdown/)
 
 ##Links
-* Links auf andere Internet-Seiten/Github-Seiten sehen so aus: `[beliebiger Titel](https://help.github.com/articles/relative-links-in-readmes/)`
+* Links auf andere Internet-Seiten/Github-Seiten sehen so aus: `[beliebiger Titel](https://help.github.com/articles/relative-links-in-readmes/info.htm)`
 * für Links auf andere Seiten **im** Wiki bitte *relative* Links verwenden: `[beliebiger Titel](Dokumentname)`
 
 ## Bilder
