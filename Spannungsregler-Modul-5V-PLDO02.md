@@ -1,6 +1,6 @@
 # Schaltregler Modul PLDO02
 
-Das PLDO02 Modul ist ein Spannungsregler (Schaltregler, Step Down) von Display3000. Als Schaltregler ist es dazu geeignet, größere Spannungsdifferenzen ohne großen Energieverlust (zb. als Wärme) zu überbrücken.
+Das PLDO02 Modul ist ein Spannungsregler (Schaltregler, Step Down) von [Display3000](http://www.shop.display3000.com/). Als Schaltregler ist es dazu geeignet, größere Spannungsdifferenzen ohne großen Energieverlust (zb. als Wärme) zu überbrücken.
 
 ## Externe Infos
 
