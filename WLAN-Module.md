@@ -23,15 +23,15 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 </td></tr>
 <tr>
 <td> GND</td>
-<td> Masse Anschluss mit UART Port teilen
+<td> Masse Anschluss, mit UART Port teilen
 </td></tr>
 <tr>
 <td> RXD</td>
-<td> uart interface
+<td> UART Interface: Empfangen
 </td></tr>
 <tr>
 <td> TXD  </td>
-<td> uart interface
+<td> UART Interface: Senden
 </td></tr>
 <tr>
 <td> VCC </td>
