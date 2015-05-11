@@ -1,6 +1,6 @@
 # Strom Sensoren
 
-Häufig werden zur Strommessung die Chips von [Allegro](www.allegromicro.com) auf bastlerfreundlichen Trägerboards verbaut.
+Häufig werden zur Strommessung die Chips von [Allegromicro](www.allegromicro.com) auf bastlerfreundlichen Trägerboards verbaut.
 
 Je nach Chip Ausführung sind Stromstärken von 5A (ACS712 5A) bis zu 20A (ACS712-20 20A) messbar.
 Die Ausgabe erfolgt an einem analogen Ausgang.
