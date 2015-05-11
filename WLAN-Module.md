@@ -18,8 +18,8 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 <th> Beschreibung
 </th></tr>
 <tr>
-<td> VCC, GND* </td>
-<td> power supply, better use a standalone, and share ground with uart port
+<td> VCC, GND </td>
+<td> share ground with uart port
 </td></tr>
 <tr>
 <td> TXD, RXD** </td>
@@ -34,8 +34,8 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 <td> Chip select on high TTL, should be set for both mode
 </td></tr>
 <tr>
-<td> GPIO 2 </td>
-<td> should be high TTL on start
+<td> VCC </td>
+<td> power supply, better use a standalone,
 </td></tr>
 <tr>
 <td> LEDs </td>
