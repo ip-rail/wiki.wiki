@@ -18,7 +18,7 @@
 * [WLAN Module](https://github.com/ip-rail/wiki/wiki/WLAN-Module)
 * [Spannungsregler](https://github.com/ip-rail/wiki/wiki/Spannungsregler)
 * [Strom Sensoren](https://github.com/ip-rail/wiki/wiki/Strom-Sensoren)
-* Level Converter
+* [Level Converter](https://github.com/ip-rail/wiki/wiki/Level-Converter)
 
 
 # Software
