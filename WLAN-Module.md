@@ -11,8 +11,9 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 * [Informative Anwenderseite](https://nurdspace.nl/ESP8266)
 
 ## Ansteuerung
+* Voreingestellte Baud rate: 57.600 
 * HW_Trigger: 
-* RESET:
+* RESET: AT-Kommando: AT+RST 
 
 ## Kommandos für die Serielle Schnittstelle
 S/W Trigger Function
