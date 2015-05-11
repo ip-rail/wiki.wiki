@@ -9,7 +9,7 @@ Bspw. bei gleichzeitig 2 Kanälen sind je 480mA dauerhaft, bei 4 Kanälen sind j
 
 Anschaltung:
 Die Eingänge (0-7) werden an den Mikrocontroller bspw. Atmega 2561 angeschlossen. 
-Die Ausgänge (0-7) werden an die Masse-Anschlüsse angeschlossen. Diese Besonderheit erlaubt die gleichzeitige Schaltung von Verbrauchern mit unterschiedlichen Spannungen z.B. 1x Relais mit 12V, 2x Relais mit 24V und 5x Lampen mit 3,3 Volt.
+Die Ausgänge (0-7) werden an die Masse-Anschlüsse der Verbraucher angeschlossen. Diese Besonderheit erlaubt die gleichzeitige Schaltung von Verbrauchern mit unterschiedlichen Spannungen z.B. 1x Relais mit 12V, 2x Relais mit 24V und 5x Lampen mit 3,3 Volt.
 
 
 
