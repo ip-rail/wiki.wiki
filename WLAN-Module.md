@@ -1,4 +1,4 @@
-# WLAN Module
+# Das WLAN Modul ESP8266 von espressif
 
 Hier werden mögliche Alternativen zum ursprünglichen WLAN-Modul des WLANcroc-Projekts vorgestellt.
 Den Anfang macht das Modul ESP8266 von espressif.
