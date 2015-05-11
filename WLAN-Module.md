@@ -20,11 +20,11 @@ S/W Trigger Function
 
 ### Umschaltung Client -> AP
 
-1. Mode auf AP ändern: <GO0>
-1. SSID ändern: <GSmeineWiznetSSID>
+1. Mode auf AP ändern: <2>               AT Kommando: AT+CWMODE=<2>
+1. SSID ändern: <meineESP8266SSID>       AT Kommando: AT+CWSAP=<ssid>
 
 ### Umschaltung AP -> Client
 
-1. Mode auf Client ändern: <GO3>
-1. SSID: <GSmeineRouterSSID> (danach ist ein neues <+++> fällig)
+1. Mode auf Client ändern: <1>           AT Kommando: AT+CWMODE=<1>
+1. SSID: <meineESP8266SSIDD>             AT Kommando: AT+CWSAP=<ssid>
 1. WLAN-Security umstellen: zB. (Datails siehe AT Commands).
