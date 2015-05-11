@@ -5,14 +5,11 @@ Das ESP8266 ist von espressif.
 
 ## Externe Infos
 
-    Offizielle Produktseite espressif
-    Firmware Update ESP8266
+* Offizielle Produktseite espressif
+* Firmware Update ESP8266
+* ESP8266 Varianten
+* Modul Handbuch
+* Ansteuerung
 
-## Nützliche Foren und Produktseiten
-
-    ESP8266 Varianten
-    Modul Handbuch
-    Ansteuerung
-
-
+## Umschaltung zwischen Client- und AP-Modus
 
