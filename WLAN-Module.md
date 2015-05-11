@@ -12,7 +12,7 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 
 ## Modul ESP8266-05 Pin Beschreibung
 
-Beachte: Alle Pins sind 3,3 Volt. Eine direkte Verbindung mit 5,0 Volt Pins eines Mikrocontrollers kann das ESP8266 Modul zerstören oder die Kommunikation beeinträchtigen. Verwende bei unterschiedlichen Spannungsniveaus einen Level Converter.
+Beachte: Alle Pins sind 3,3 Volt. Eine direkte Verbindung mit 5,0 Volt Pins eines Mikrocontrollers kann das ESP8266 Modul zerstören oder die Kommunikation beeinträchtigen. Verwende bei unterschiedlichen Spannungsniveaus einen [Level Converter](https://github.com/ip-rail/wiki/wiki/Level-Converter).
  
 <table class="wikitable sortable">
 
