@@ -35,11 +35,11 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 </td></tr>
 <tr>
 <td> VCC </td>
-<td> Strom Versorgung, separate Versorgung empfohlen
+<td> Strom Versorgung 3,3 Volt, separate Versorgung empfohlen
 </td></tr>
 <tr>
 <td> LED's </td>
-<td> Rot konstant zeigt Energiestatus, blau Modulstatus, blinkt einmal wenn das Modul bootet
+<td> Rot = Energiestatus, konstant bei Stromversorgung; Blau = Modulstatus, blinkt einmal wenn das Modul bootet
 </td></tr></table>
 
 ## Ansteuerung
