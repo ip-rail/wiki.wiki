@@ -39,7 +39,7 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 </td></tr>
 <tr>
 <td> LEDs </td>
-<td> Rot konstant zeigt Energiestatus, blau Modulstatus, blinkt einmal wenn das Module bootet
+<td> Rot konstant zeigt Energiestatus, blau Modulstatus, blinkt einmal wenn das Modul bootet
 </td></tr></table>
 
 ## Ansteuerung
