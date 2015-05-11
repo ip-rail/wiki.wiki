@@ -25,6 +25,8 @@ Auch diese findet man bei ebay in verschiedener Ausstattung.
 
 Die Eingangsspannung ist variabel von 5,0 bis 32,0V Volt runter regelbar auf Ausgangsspannungen von 0,8 bis 30,0V bei einer Stromstärke von max. 5,0 Ampere.
 
+Suchkriterien bei ebay: Step down 5A 5V-32V to 0.8V-30V Power Supply Module 5A
+
 * [Datenblatt XL4005](http://www.xlsemi.com/datasheet/XL4015%20datasheet.pdf)
 
 Die Eingangsspannung ist variabel von 8,0 bis 36,0V Volt runter regelbar auf Ausgangsspannungen von 1,25 bis 32,0V bei einer Stromstärke von max. 5,0 Ampere.
