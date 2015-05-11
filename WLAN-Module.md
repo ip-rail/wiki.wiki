@@ -8,7 +8,7 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 * [Offizielle Produktseite espressif](http://espressif.com/en/products/esp8266/)
 * [Firmware Update ESP8266](http://espressif.com/new-sdk-release/)
 * ESP8266 Varianten
-* Modul Handbuch
+* [SDK Manual](http://bbs.espressif.com/download/file.php?id=312)
 
 ## Ansteuerung
 
