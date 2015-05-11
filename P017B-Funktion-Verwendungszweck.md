@@ -1,0 +1,1 @@
+Der ULN2803 kann mit 3,3V oder 5V betrieben werden (sowohl Versorgungsspannung des Chips, als auch Logik-Signale wie i2c). Das Modul kann somit am Raspberry Pi (3,3V) und am ATMega mit 5V Versorgung betrieben werden. Die LED-Spannugn darf max. 40V betragen. 
