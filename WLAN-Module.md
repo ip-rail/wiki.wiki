@@ -9,7 +9,18 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 * [Firmware Update ESP8266](http://espressif.com/new-sdk-release/)
 * ESP8266 Varianten
 * Modul Handbuch
-* Ansteuerung
+
+## Ansteuerung
 
 ## Umschaltung zwischen Client- und AP-Modus
 
+### Umschaltung Client -> AP
+
+* Mode auf AP ändern: <GO0>
+* SSID ändern: <GSmeineWiznetSSID>
+
+### Umschaltung AP -> Client
+
+* Mode auf Client ändern: <GO3>
+* SSID: <GSmeineRouterSSID> (danach ist ein neues <+++> fällig)
+* WLAN-Security umstellen: zB. (Datails siehe AT Commands).
