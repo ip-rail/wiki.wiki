@@ -1,6 +1,6 @@
 Die Steuerung des LED-Controllers mit den i2c-tools in der Shell ist zwar nett, aber in der Praxis wird man die Steuerung komfortabel programmieren wollen. Daher hier die ganzen Funktionen der [[PLED01 Steuerung per i2cset|PLED01 Steuerung per i2cset]] noch in einer Script-Sprache, dem am Raspberry Pi recht gebräuchlichen Python. Die Aufrufe sind im Prinzip identisch: zuerst der Wert für's Control-Register, dann die Daten.
 
-
+```python
 	import smbus as smbus
 	import time
 
@@ -42,7 +42,7 @@ Die Steuerung des LED-Controllers mit den i2c-tools in der Shell ist zwar nett, 
 	i2c.write_byte_data(i2c_addr,0x12,0x0e)
 	# software reset
 	i2c.write_i2c_block_data(0x03,0xa5,[0x5a])
-
+```
 
 ## Anwendungsbeispiel
 
