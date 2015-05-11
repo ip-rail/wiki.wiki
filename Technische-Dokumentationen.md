@@ -15,7 +15,7 @@
 * [[ULN2803 Adapterboard P017B|P017B]]
 
 ## andere verwendbare Module
-* WLAN Module
+* [WLAN Module](https://github.com/ip-rail/wiki/wiki/WLAN-Module)
 * Spannungswandler
 * Strom Sensoren
 
