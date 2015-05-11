@@ -20,7 +20,7 @@ S/W Trigger Function
 
 ### Umschaltung Client -> AP
 
-1. Mode auf AP ändern: \<2>               AT Kommando: AT+CWMODE=\<2>
+1. Mode auf AP ändern: \<2>               \AT Kommando: AT+CWMODE=\<2>
 1. SSID ändern: \<meineESP8266SSID>       AT Kommando: AT+CWSAP=\<meineESP8266SSID>
 
 ### Umschaltung AP -> Client
