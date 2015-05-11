@@ -18,28 +18,28 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 <th> Beschreibung
 </th></tr>
 <tr>
-<td> VCC, GND </td>
-<td> share ground with uart port
+<td> RST</td>
+<td> Neustart bei niedrigem TTL Level
 </td></tr>
 <tr>
-<td> TXD, RXD** </td>
+<td> GND</td>
+<td> Masse Anschluss mit UART Port teilen
+</td></tr>
+<tr>
+<td> RXD</td>
 <td> uart interface
 </td></tr>
 <tr>
-<td> RST</td>
-<td> Restart on low TTL
-</td></tr>
-<tr>
-<td> CH_PD  </td>
-<td> Chip select on high TTL, should be set for both mode
+<td> TXD  </td>
+<td> uart interface
 </td></tr>
 <tr>
 <td> VCC </td>
-<td> power supply, better use a standalone,
+<td> Strom Versorgung, separate Versorgung empfohlen
 </td></tr>
 <tr>
 <td> LEDs </td>
-<td> Red keeps constants on to show the power status, and Blue for module status, it's flashing once when module boot
+<td> Rot konstant zeigt Energiestatus, blau Modulstatus, blinkt einmal wenn das Module bootet
 </td></tr></table>
 
 ## Ansteuerung
