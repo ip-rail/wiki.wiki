@@ -28,7 +28,8 @@ Beim Start des MC wird auf der seriellen Schnittstelle 0,33 Sekunden auf ein Sig
 ###Linux
 ####FBoot-Linux
 * [Download FBoot-Linux](https://github.com/Boregard/FBoot-Linux)
-* Läuft auch am Raspberry Pi ausgezeichnet. Entweder per git Befehl oder als .zip downloaden und mit `make` kompilieren. Aufruf am Raspi zB: `./bootloader -d /dev/ttyAMA0 -b 38400 -P passwort -p update.hex`
+* Läuft auch am Raspberry Pi ausgezeichnet. Entweder per git Befehl oder als .zip downloaden und mit `make` kompilieren. Aufruf am Raspi zB:
+`./bootloader -d /dev/ttyAMA0 -b 38400 -P passwort -p update.hex`
 
 
 
