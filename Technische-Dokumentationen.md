@@ -15,13 +15,16 @@
 * [[ULN2803 Adapterboard P017B|P017B]]
 
 ## andere verwendbare Module
-* [WLAN Module](https://github.com/ip-rail/wiki/wiki/WLAN-Module)
-* [Spannungsregler](https://github.com/ip-rail/wiki/wiki/Spannungsregler)
-* [Strom Sensoren](https://github.com/ip-rail/wiki/wiki/Strom-Sensoren)
-* [Level Converter](https://github.com/ip-rail/wiki/wiki/Level-Converter)
+* [WLAN Module](WLAN-Module)
+* [Spannungsregler](Spannungsregler)
+* [Strom Sensoren](Strom-Sensoren)
+* [Level Converter](Level-Converter)
 
 
 # Software
+
+##[Bootloader](Bootloader)
+
 ## [Lok Firmware UC02 ATMega2561] (https://github.com/ip-rail/schnaufi-firmware)
 * [Download] (https://github.com/ip-rail/schnaufi-firmware/releases/latest)
 
