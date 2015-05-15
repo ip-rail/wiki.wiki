@@ -25,7 +25,7 @@
 
 ##[Bootloader](Bootloader)
 
-## [Lok Firmware UC02 ATMega2561] (https://github.com/ip-rail/schnaufi-firmware)
+## [Lok Firmware UC02 ATMega2561] (atmega-loco-firmware-lokbasis)
 * [Download] (https://github.com/ip-rail/schnaufi-firmware/releases/latest)
 
 ## [Lok-Firmware-ATMega328](https://github.com/ip-rail/Lok-Firmware-ATMega328)
