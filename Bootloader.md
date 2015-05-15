@@ -1,25 +1,25 @@
-Mit dem Bootloader können Updates der eigentlichen Mikrocontroller-Software durchgeführt werden. 
+Mit dem Bootloader kÃ¶nnen Updates der eigentlichen Mikrocontroller-Software durchgefÃ¼hrt werden. 
 
 
-#Bootloader für ATMega Mikrocontroller
-Es wird FastBoot v2.1 von Peter Dannegger verwendet. Dieser Bootloader ist am WLANcroc-Board UC02 vorinstalliert und läßt sich nicht ohne spezielle Programmierhardware ändern.
-Beim Start des MC wird auf der seriellen Schnittstelle 0,33 Sekunden auf ein Signal vom Programmiertool gewartet. Ist das Programmiertool aktiv, wird mit dem Updatevorgang begonnen. Wenn nicht, wird die eigentlichen Mikrocontroller-Software ausgeführt.
+#Bootloader fÃ¼r ATMega Mikrocontroller
+Es wird FastBoot v2.1 von Peter Dannegger verwendet. Dieser Bootloader ist am WLANcroc-Board UC02 vorinstalliert und lÃ¤ÃŸt sich nicht ohne spezielle Programmierhardware Ã¤ndern.
+Beim Start des MC wird auf der seriellen Schnittstelle 0,33 Sekunden auf ein Signal vom Programmiertool gewartet. Ist das Programmiertool aktiv, wird mit dem Updatevorgang begonnen. Wenn nicht, wird die eigentlichen Mikrocontroller-Software ausgefÃ¼hrt.
 
 ## Externe Infos
 
 * [Fastboot-Beschreibung von mikrocontroller.net](https://www.mikrocontroller.net/articles/AVR_Bootloader_FastBoot_von_Peter_Dannegger)
 
-##Fastboot für ATMega2561
-* wird am WLANcroc-Board UC02 benötigt
+##Fastboot fÃ¼r ATMega2561
+* wird am WLANcroc-Board UC02 benÃ¶tigt
 * [Download](https://ip-rail.github.io/download/fastboot2561.hex)
 
 
-##Fastboot für ATMega328
-* für Arduino Pro Mini und Arduino Nano Boards (auch Klone)
+##Fastboot fÃ¼r ATMega328
+* fÃ¼r Arduino Pro Mini und Arduino Nano Boards (auch Klone)
 * [Download](https://ip-rail.github.io/download/fastboot328.hex)
  
 
-##Programmiertools für Fastboot
+##Programmiertools fÃ¼r Fastboot
 
 ###Windows
 ####UpdateLoader
@@ -28,7 +28,7 @@ Beim Start des MC wird auf der seriellen Schnittstelle 0,33 Sekunden auf ein Sig
 ###Linux
 ####FBoot-Linux
 * [Download FBoot-Linux](https://github.com/Boregard/FBoot-Linux)
-* Läuft auch am Raspberry Pi ausgezeichnet. Entweder per git Befehl oder als .zip downloaden und mit `make` kompilieren. Aufruf am Raspi zB: `./bootloader -d /dev/ttyAMA0 -b 38400 -P passwort -p update.hex`
+* LÃ¤uft auch am Raspberry Pi ausgezeichnet. Entweder per git Befehl oder als .zip downloaden und mit `make` kompilieren. Aufruf am Raspi zB: `./bootloader -d /dev/ttyAMA0 -b 38400 -P passwort -p update.hex`
 
 
 
