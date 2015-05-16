@@ -19,12 +19,12 @@ Die Bedeutung der einzelnen Befehlsoptionen:
 * 0: I2C Bus Nummer 0
 * 0x0e: I2C Adresse des LED-Moduls
 * 0x00: Wert für's "Control Register": kein Weiterzählen der Registeradresse, nur 1 Register (Nummer 0) wird beschrieben
-* 0x81: Mode1 Sleep auf 0!!
+* 0x01: Mode1 Sleep auf 0!! ALLCALL-Adresse aktiv(1)
 * "0x" ist die Kennzeichnung für hexadezimale Zahlen, man kann das natürlich auch in dezimal (ohne Kennung) oder binär ("0b") angeben.
 
 Diese Konfiguration gleich für alle LED-Controller am Bus durchführen:
 
-    i2cset -y 0 0x70 0x00 0x81
+    i2cset -y 0 0x70 0x00 0x01
 
 Der Befehl unterscheidet sich nur durch die angegebene I2C-Adresse 0x70, die "All Call"-Adresse des LED-Chips. Über diese Adresse nimmt den Befehl jedes am I2C-Bus hängende LED-Controller-Modul des gleichen Typs entgegen.
 
