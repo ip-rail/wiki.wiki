@@ -90,6 +90,24 @@ Die Belegung des UC02 Mikrocontroller Boards für die OpenSource Variante [atmeg
 | PG2 | | 
 | PG5 | Timer 0, 8bit OC0B | 
 
+
+##GPIOs frei zum Schalten
+
+* für Licht und andere Schalt-Funktionen
+
+| Port | freie Pins für Schaltfunktionen (1-8)       | Nummern für Schalt-Befehl (1-8) | binär      | dez. |
+| ---- | ------------------------------------------- | ------------------------------- | ---------- | ---- |
+| A    | nichts frei                                 |                                 | 0b00000000 | 0    |
+| B    | PB0-3 (SPI),PB4 (Timer), PB7 (Timer): 1-4,8 | 1-4,8                           | 0b10001111 | 143  |
+| C    | ULN2803  PC0-7                              | 1-8                             | 0b11111111 | 255  |
+| D    | PD4-7                                       | 5-8                             | 0b11110000 | 240  |
+| E    | PE3-5                                       | 4-6                             | 0b00111000 | 56   |
+| F    | nicht frei (vorerst alle ADCs reserviert)   |                                 | 0b00000000 | 0    |
+| G    | PG0-2,5 (einzelne Pins auf Platine)         | 1-3,5                           | 0b00010111 | 23   |
+
+* die Pins an den Mikrocontrollerports werden von 0-7 numeriert. Zur besseren Verständlichkeit verwenden die Schaltbefehle aber die für Laien veständlichere Numerierung von 1-8!
+
+
 ##Sonstiges
 
 * Reset: kann nur vom ISP Port Pin 5 abgegriffen werden (zB. für Reset durch Raspi)
