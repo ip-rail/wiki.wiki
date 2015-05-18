@@ -105,7 +105,7 @@ Die Belegung des UC02 Mikrocontroller Boards für die OpenSource Variante [atmeg
 | F    | nicht frei (vorerst alle ADCs reserviert)   |                                 | 0b00000000 | 0    |
 | G    | PG0-2,5 (einzelne Pins auf Platine)         | 1-3,5                           | 0b00010111 | 23   |
 
-* die Pins an den Mikrocontrollerports werden von 0-7 numeriert. Zur besseren Verständlichkeit verwenden die Schaltbefehle aber die für Laien veständlichere Numerierung von 1-8!
+* die Pins an den Mikrocontrollerports werden von 0-7 numeriert. Zur besseren Verständlichkeit verwenden die Schaltbefehle aber die für Laien verständlichere Numerierung von 1-8!
 
 
 ##Sonstiges
