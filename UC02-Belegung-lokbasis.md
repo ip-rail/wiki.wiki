@@ -115,12 +115,12 @@ Die Belegung des UC02 Mikrocontroller Boards für die OpenSource Variante [atmeg
 
 #Timer-Verwendung
 
-| Timer | Auflösung | Besonderheiten | Verwendung |
-| ---- | -------- | ------------------- | ---|
-Timer 0 |	8bit |	| Servo-Ansteuerung
-Timer 1 |	16bit | | Motor PWM
-Timer 2 |	8bit | | (RTC wäre möglich)	
-Timer 3 |	16bit | |		
-Timer 4 |	16bit |	nur intern verwendbar |	Servo-Ansteuerung
-Timer 5 |	16bit |	nur intern verwendbar |	Intervallsteuerung 
+| Timer   | Auflösung | Besonderheiten | Verwendung |
+| ------- | --------- | ------------------- | ---|
+| Timer 0 |	8bit  |	 | Servo-Ansteuerung
+| Timer 1 |	16bit |  | Motor PWM
+| Timer 2 |	8bit  | (RTC wäre möglich) |   |	
+| Timer 3 |	16bit |  |		
+| Timer 4 |	16bit |	nur intern verwendbar |	Servo-Ansteuerung
+| Timer 5 |	16bit |	nur intern verwendbar |	Intervallsteuerung 
 
