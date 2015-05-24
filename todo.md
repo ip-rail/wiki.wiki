@@ -1,3 +1,5 @@
 # Offene Aufgaben
 
-* Beschreibung der Varianten des [[WLAN-Modul Wiznet Wiz610wi Adapterboards|WLANmodul-Wiznet-Wiz610wi]] und ihrer Unterschiede
+##[[WLAN-Modul Wiznet Wiz610wi|WLANmodul-Wiznet-Wiz610wi]]
+* Beschreibung der Varianten des Adapterboards und ihrer Unterschiede
+* Konfiguration für den Betrieb mit der Lok-Software, Zustand nach Rücksetzen auf Factory-Defaults
