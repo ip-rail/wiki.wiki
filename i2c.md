@@ -1,7 +1,6 @@
 #I2C-Bus
-Der I2C-Bus ist ein einfacher serielle Bus, der bei verschiedenen Gelegenheiten im Projekt verwendet wird. Hier werden nur die projekt-relevanten informationen zusammengefaßt. Für einen kompletten Überblick sollte der [Wikipedia-Artikel](http://de.wikipedia.org/wiki/I%C2%B2C) bemüht werden.
+Der I2C-Bus ist ein einfacher serielle Bus, der bei verschiedenen Gelegenheiten im Projekt verwendet wird. Hier werden nur die projekt-relevanten Informationen zusammengefaßt. Für einen kompletten Überblick sollte der [Wikipedia-Artikel](http://de.wikipedia.org/wiki/I%C2%B2C) bemüht werden.
 I2C ist sowohl auf den Atmel ATMega Mikrocontrollern als auch am Raspberry Pi, diversenModulen, Sensor-ICs vorhanden. Atmel verwendet dafür die anderslautende Bezeichnung: TWI (Two-Wire-Interface). Im Projekt wird der I2C-Bus zB. das [[LED-Controller Adapterboard PLED01|PLED01]] über den I2C-Bus angebunden.
-
 
 ## Externe Infos
 * [wikipedia Artikel zu I2C](http://de.wikipedia.org/wiki/I%C2%B2C)
