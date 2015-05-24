@@ -1,6 +1,8 @@
-#H-Brücken-Modul PHB01
+#H-BrÃ¼cken-Modul PHB01
 
-Das H-Brücken-Modul von [Display3000](http://www.shop.display3000.com/) ist für die Steuerung der Lok-Motoren zuständig. Das Modul existiert in 2 Varianten mit unterschiedlichen Eigenschaften
+![test](https://github.com/ip-rail/wiki/blob/master/images/wlc-modules/phb01-sml.jpg)
+
+Das H-BrÃ¼cken-Modul von [Display3000](http://www.shop.display3000.com/) ist fÃ¼r die Steuerung der Lok-Motoren zustÃ¤ndig. Das Modul existiert in 2 Varianten mit unterschiedlichen Eigenschaften
 
 | Name    | Versorgungsspannugn max | Dauerstrom max | Anlaufstrom max
 | --------| ------------- | --------- | --------- |
