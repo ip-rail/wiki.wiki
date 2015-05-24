@@ -1,5 +1,7 @@
 Die Belegung des UC02 Mikrocontroller Boards für die OpenSource Variante [atmega-loco-firmware-lokbasis](https://github.com/ip-rail/atmega-loco-firmware-lokbasis)
 
+![](https://github.com/ip-rail/wiki/blob/master/images/wlc-modules/uc02-sml.jpg)
+
 #Belegung IO
 
 ##Port A
