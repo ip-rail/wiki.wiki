@@ -3,7 +3,7 @@ Der I2C-Bus ist ein einfacher serielle Bus, der bei verschiedenen Gelegenheiten 
 I2C ist sowohl auf den Atmel ATMega Mikrocontrollern als auch am Raspberry Pi, diversenModulen, Sensor-ICs vorhanden. Atmel verwendet dafür die anderslautende Bezeichnung: TWI (Two-Wire-Interface). Im Projekt wird der I2C-Bus zB. das [[LED-Controller Adapterboard PLED01|PLED01]] über den I2C-Bus angebunden.
 
 ## Externe Infos
-* [wikipedia Artikel zu I2C](http://de.wikipedia.org/wiki/I%C2%B2C)
+* [Wikipedia Artikel zu I2C](http://de.wikipedia.org/wiki/I%C2%B2C)
 
 ## Adressierung
 Eine I2C-Adresse besteht aus 7 Bit und es stehen grundsätzlich 112 Adressen für Geräte am Bus zur Verfügung (einige Adressen sind schon durch den I2C-Standard für Sonderzwecke reserviert. Des Weiteren kann es auch sein, dass I2C-Slaves am Bus zusätzliche Adressen für Spezialfunktionen benötigen, was die Adressen weiter einschränkt. Die verfügbaren Adressen sind für die ip-rail Anwendungen aus derzeitiger Sicht mehr als ausreichend. Es wurden später 10 Bit Adressen eingeführt, die zusammen mit den 7 Bit Adressen genutzt werden können. Die 10 bit Adressen werden im Projekt bisher aber nicht verwendet.
