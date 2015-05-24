@@ -2,7 +2,7 @@
 ![Wiznet Front](https://github.com/ip-rail/wiki/blob/master/images/wlc-modules/wiznet-front-sml.jpg)
 ![Wiznet Rückseite](https://github.com/ip-rail/wiki/blob/master/images/wlc-modules/wiznet-back-sml.jpg)
 
-Das ursprüngliche WLAN-Modul des WLANcroc-Projekts. Das Adapterboard P021 ist von [Display3000](http://www.shop.display3000.com/)
+Das ursprüngliche WLAN-Modul des WLANcroc-Projekts. Das Adapterboard P021 ist von [Display3000](http://www.shop.display3000.com/). Achtung: vom Adapterboard existieren mehrere unterschiedliche Versionen!
 
 # Externe Infos
 * [Offizielle Produktseite Wiznet](http://old.wiznet.co.kr/Sub_Modules/en/product/Product_Detail.asp?cate1=&cate2=&cate3=&pid=1020)
