@@ -20,6 +20,9 @@
 * [Strom Sensoren](Strom-Sensoren)
 * [Level Converter](Level-Converter)
 
+## Elektronik allgemein
+* [I2C-bus](i2c)
+
 
 # Software
 
