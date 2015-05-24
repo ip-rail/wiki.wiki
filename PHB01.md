@@ -7,12 +7,14 @@ Das H-Brücken-Modul von [Display3000](http://www.shop.display3000.com/) ist für 
 | PHB01a  | 30V           | 15A (21A) | 170A      |
 | PHB01b  | 40V           | 12A (18A) | 140A      |
 
+Das PHB01 ist mit diskreten MOSFETs und dem Controller-Chip [Allegro A3941](http://www.allegromicro.com/en/Products/Motor-Driver-And-Interface-ICs/Brush-DC-Motor-Drivers/A3941.aspx) aufgebaut.
+
 
 ## Externe Infos
 * [Display 3000 Produktseite PHB01a](http://www.shop.display3000.com/elektronikmodule/h-bruecken-_-treiber/h-bruecke-30v-21a_motorsteuerung.html)
 * [Display 3000 Produktseite PHB01b](http://www.shop.display3000.com/elektronikmodule/h-bruecken-_-treiber/h-bruecke-40v-18a_motorsteuerung.html)
 * [Modul Handbuch](http://www.shop.display3000.com/media/docs/manual-phb01-02_v2.01.pdf)
-
+* [Allegro A3941 Datenblatt](http://www.allegromicro.com/~/media/Files/Datasheets/A3941-Datasheet.ashx)
 
 ## Anschluss
 
