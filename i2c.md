@@ -12,12 +12,13 @@ Ein I2C-Slave-Chip/Modul hat im Normalfall eine fix vorgegebene Adresse, von der
 
 Ein ATMega  kann (wie jeder andere Mikrocontroller) sowohl als I2C-Master als auch als -Slave eingesetzt werden.
 
-Bei der I2C-Adressierung muss aber ein Detail beachtet werden, das zwar trivial ist, in der Praxis aber manchmal zur Verwirrung führt. Bei der Übertragung am Bus wird die Adresse als erstes Byte übertragen. Dabei ist die eigentlich I2C-Adresse in den obersten 7 Bits dieses Bytes kodiert. Das unterste (niederwertigste) bit gibt an, ob ein Lese- oder Schreib-Zugriff erfolgt.
-Die Linux i2c-tools und der Raspberry Pi Software-Code verwenden die 7 bit Adressen direkt (programmiertechnisch natürlich in einem Byte, dessen oberstes Bit immer 0 ist). Bei den ATMega Mikrocontrollern pgrogrammiert man direkt auf Protokoll-Ebene und daher wird dort immer gleich die um 1 Bit nach oben verschobene Adresse verwendet wird, zu der dann nur das Lese/Schreib-bit dazu addiert wird.
+Bei der I2C-Adressierung muss aber ein Detail beachtet werden, das zwar trivial ist, in der Praxis aber manchmal zur Verwirrung führt. Bei der Übertragung am Bus wird die Adresse als erstes Byte übertragen. Dabei ist die eigentlich I2C-Adresse in den obersten 7 Bits dieses Bytes kodiert. Das unterste (niederwertigste) Bit gibt an, ob ein Lese- oder Schreib-Zugriff erfolgt.
+Die Linux i2c-tools und der Raspberry Pi Software-Code verwenden die 7 Bit Adressen direkt (programmiertechnisch natürlich in einem Byte, dessen oberstes Bit immer 0 ist). Bei den ATMega Mikrocontrollern programmiert man auf Protokoll-Ebene und daher wird dort immer gleich die um 1 Bit nach oben verschobene Adresse verwendet, zu der dann nur das Lese/Schreib-Bit dazu addiert werden muss. Also aufpassen (ob jemand von der I2C-Adresse [immer 7Bit!] oder von den Daten am Bus spricht) und nicht verwirren lassen!
 
 
 ## Beschaltung
+Die Takt- und Datenleitung müssen bei I2C mit einem Pull-Up-Widerstand an die Versorgungsspannung angeschlossen werden. Das ist sowohl am UC02 als auch am Raspberry Pi bereits erledigt!
 
 ## Pegelwandlung
-* Es ist nicht jeder Pegelwandler für I2C geeignet!
+* Es ist nicht jeder [Pegelwandler](Level-Converter) für I2C geeignet! Ideal sind die Pegelwandler mit 1 FET pro Kanal (typischerweise BSS138), die es von Sparkfun, Adafruit oder Watterott gibt.
 
