@@ -97,7 +97,7 @@ Die Belegung des UC02 Mikrocontroller Boards für die OpenSource Variante [atmeg
 
 * für Licht und andere Schalt-Funktionen
 
-| Port | freie Pins für Schaltfunktionen (1-8)       | Nummern für Schalt-Befehl (1-8) | binär      | dez. |
+| Port | freie Pins für Schaltfunktionen (0-7)       | Nummern für Schalt-Befehl (1-8) | binär      | dez. |
 | ---- | ------------------------------------------- | ------------------------------- | ---------- | ---- |
 | A    | nichts frei                                 |                                 | 0b00000000 | 0    |
 | B    | PB0-3 (SPI),PB4 (Timer), PB7 (Timer): 1-4,8 | 1-4,8                           | 0b10001111 | 143  |
