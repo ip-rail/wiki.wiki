@@ -20,5 +20,8 @@ Das PHB01 ist mit diskreten MOSFETs und dem Controller-Chip [Allegro A3941](http
 
 ## Anschluss
 
+## Ansteuerung
 
+# Reset
+Wird die Reset-Leitung dauerhaft auf LOW (GND) gelegt, geht das Modul in den Sleep-Modus. Mit einem  LOW-Impuls (zwischen 0,1µs und 3,5µs) wird das Modul im Fehlerfall zurückgesetzt, wenn es zB. die Motoren wegen eines erkannten Kurzschlusses abgeschalten hat.
 
