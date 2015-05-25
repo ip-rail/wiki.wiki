@@ -1,3 +1,5 @@
+Das P017B-Board ist das einzige original-WLANcroc Modul, das sich 1:1 auf einen der 10poligen Stecker des UC02 Prozessorboards verbinden läßt. Diese Gelegenheit sollte man nutzen!
+
 Der ULN2303 besitzt 8 Eingänge und 8 Ausgänge. Der Chip benötigt keine eigene Spannungsversorgung.
 Die Eingänge können mit einer Spannung von 2,5 - 5,0 Volt und 0,5 - 2 mA pro Eingang betrieben werden. Sie sind damit sowohl am Raspberry Pi (3,3V) und am ATMega (5,0 V) nutzbar.
 Die Ausgänge verkraften eine Spannung bis 50 Volt mit max. 500mA Dauerstrom pro Kanal. Kurzfristig sind 600 mA zulässig.
