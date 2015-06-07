@@ -8,6 +8,7 @@ Den Anfang macht das Modul ESP8266 von [espressif](http://espressif.com/).
 * [Offizielle Produktseite espressif](http://espressif.com/en/products/esp8266/)
 * [Firmware Update ESP8266](http://espressif.com/new-sdk-release/)
 * [SDK Manual](http://bbs.espressif.com/download/file.php?id=312)
+* [ESP8266 Artikel bei mikrocontroller.net](https://www.mikrocontroller.net/articles/ESP8266)
 * [Informative Anwenderseite](https://nurdspace.nl/ESP8266)
 
 ## Modul ESP8266-05 Pin Beschreibung
