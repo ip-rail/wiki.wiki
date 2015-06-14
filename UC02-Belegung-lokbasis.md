@@ -69,7 +69,7 @@ Die Belegung des UC02 Mikrocontroller Boards für die OpenSource Variante [atmeg
 
 | Pin  | Funktion | Verwendung          |
 | ---- | -------- | ------------------- |
-| PF0  |  ADC U Schiene
+| PF0  |  ADC     | U Schiene 
 | PF1  |  ADC
 | PF2  |  ADC
 | PF3  |  ADC
