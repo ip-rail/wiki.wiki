@@ -21,11 +21,14 @@ Die Belegung des UC02 Mikrocontroller Boards für die OpenSource Variante [atmeg
 
 | Pin  | Funktion | Verwendung          |
 | ---- | -------- | ------------------- |
-| PB0-PB3 | (SPI) | wird derzeit nicht benutzt
-| PB4  | Timer2, 8bit OC2A |  
-| PB5  | Timer1, 16bit OC1A | H-Brücke1 PWM
-| PB6  | Timer1, 16bit OC1B | H-Brücke2 PWM
-| PB7  | Timer1, 16bit OC1C / Timer0, 8bit OC0A | 
+| PB0  | SS (SPI) / PCINT0 | SPI wird derzeit nicht benutzt |
+| PB1  | SCK (SPI) / PCINT1 | |
+| PB2  | MOSI (SPI) / PCINT2 | |
+| PB3  | MISO (SPI) / PCINT3 | |
+| PB4  | Timer2, 8bit OC2A / PCINT4 |  
+| PB5  | Timer1, 16bit OC1A / PCINT5 | H-Brücke1 PWM |
+| PB6  | Timer1, 16bit OC1B / PCINT6 | H-Brücke2 PWM |
+| PB7  | Timer1, 16bit OC1C / Timer0, 8bit OC0A / PCINT7 | 
 
 ##Port C
 
