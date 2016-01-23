@@ -4,7 +4,7 @@
 
 Das H-Brücken-Modul von [Display3000](http://www.shop.display3000.com/) ist für die Steuerung der Lok-Motoren zuständig. Das Modul existiert in 2 Varianten mit unterschiedlichen Eigenschaften
 
-| Name    | Versorgungsspannugn max | Dauerstrom max | Anlaufstrom max
+| Name    | Versorgungsspannung max | Dauerstrom max | Anlaufstrom max
 | --------| ------------- | --------- | --------- |
 | PHB01a  | 30V           | 15A (21A) | 170A      |
 | PHB01b  | 40V           | 12A (18A) | 140A      |
