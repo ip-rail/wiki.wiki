@@ -47,10 +47,10 @@ Die Belegung des UC02 Mikrocontroller Boards für die OpenSource Variante [atmeg
 
 | Pin  | Funktion | Verwendung          |
 | ---- | -------- | ------------------- |
-| PD0  | I2C SDA  | I2C
-| PD1  | I2C SCL  | I2C
-| PD2  | RX Uart1 | (früher Wiznet) RFID oä bei Raspi Betrieb
-| PD3  | TX Uart1 | (früher Wiznet) RFID oä bei Raspi Betrieb
+| PD0  | I2C SDA  | I2C (Ledcontroller, Sensoren)
+| PD1  | I2C SCL  | I2C (Ledcontroller, Sensoren)
+| PD2  | RX Uart1 | WLAN-Modul, bei Raspi Betrieb frei für RFID oä.
+| PD3  | TX Uart1 | WLAN-Modul, bei Raspi Betrieb frei für RFID oä.
 | PD4  |  |
 | PD5  |  |
 | PD6  |  |
