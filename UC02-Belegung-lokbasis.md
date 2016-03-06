@@ -72,14 +72,14 @@ Die Belegung des UC02 Mikrocontroller Boards für die OpenSource Variante [atmeg
 
 | Pin  | Funktion | Verwendung          |
 | ---- | -------- | ------------------- |
-| PF0  |  ADC     | U Schiene 
-| PF1  |  ADC
-| PF2  |  ADC
-| PF3  |  ADC
-| PF4  |  ADC
-| PF5  |  ADC
-| PF6  |  ADC
-| PF7  |  ADC
+| PF0  |  ADC0    | U Schiene 
+| PF1  |  ADC1
+| PF2  |  ADC2
+| PF3  |  ADC3
+| PF4  |  ADC4
+| PF5  |  ADC5
+| PF6  |  ADC6
+| PF7  |  ADC7
 
 * Je nach Akkuzellen / Stromsensoren weitere Bedarf
 * ACHTUNG: für PF4 - PF7 muss JTAG in den Fuses abgeschalten werden!!
