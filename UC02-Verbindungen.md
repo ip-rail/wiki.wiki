@@ -2,6 +2,16 @@
 für die OpenSource Firmware [atmega-loco-firmware-lokbasis](https://github.com/ip-rail/atmega-loco-firmware-lokbasis)
 
 
+## Grundsätzliche Orientierung am Board
+
+![](https://github.com/ip-rail/wiki/blob/master/images/instructions/uc02_ports.png)
+
+### Belegung des 10poligen Port-Steckers
+![](https://github.com/ip-rail/wiki/blob/master/images/instructions/10pol_plug.png)
+
+
+## Verwendete Pins
+
 ![](https://github.com/ip-rail/wiki/blob/master/images/wlc-modules/UC02_connect.png)
 
 
