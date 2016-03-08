@@ -1,8 +1,14 @@
 # WLANCROC-Recycling - eine Lok soll fahren
 Hier soll gezeigt werden, wie man mit den alten WLANCROC-Komponenten doch noch zu einer fahrbereiten Lok kommt.
-Die Module und Softwarekomponenten sind vielseitig einsetzbar und können neben der Lok auch zu anderen Steuerungszwecken eingesetzt werden.
 
-Die anleitung befindet sich noch im Aufbau!
+>Tip: Die Module und Softwarekomponenten sind vielseitig einsetzbar und können neben der Lok auch zu anderen Steuerungszwecken eingesetzt werden.
+
+
+***
+
+Die Anleitung befindet sich noch im Aufbau!
+
+***
 
 
 ## Vorbereitung
@@ -10,4 +16,32 @@ Vor dem Zusammenbau sollte man sich einen Überblick über die Komponenten und A
 
 * [Verbindungen Mikrocontroller-Modul UC02](UC02-Verbindungen)
 * [Verbindungen H-Brücken-Modul PHB01](PHB01-Verbindungen)
+
+
+> benötigte Komponenten
+
+> Entscheidung welche Module verwenden
+
+> LED-Controller über I2C oder LEDs/Lämpchen über ULN2803
+
+> LEDs Vorwiderstände Strom (-Berechnung)
+
+> Stromaufnahme:
+> Antriebseinheit vorbereiten
+
+> Brückengleichrichter (idealerweise je Antriebseinheit) und Elko(s) dahinter
+
+> -> Dioden: Schottky-Dioden ausreichend strombelastbar (8A)
+
+> Sicherung?
+
+> Akku ? sonst suprcaps-pufferung für 5V Komponenten
+
+> UC02: BrownOut-Detection aktiv?
+
+> Einsatz Level-Konverter wo/wann notwendig
+
+> GBT: threads
+
+> Einbau Motorsensor (für später): http://www.gartenbahntechnik.de/forum/viewtopic.php?f=33&t=44
 
