@@ -6,7 +6,7 @@ Hier soll gezeigt werden, wie man mit den alten WLANCROC-Komponenten doch noch z
 
 ***
 
-Die Anleitung befindet sich noch im Aufbau!
+!!!!!!!!!!!!!!!!  Die Anleitung befindet sich noch im Aufbau  !!!!!!!!!!!!!!!!
 
 ***
 
