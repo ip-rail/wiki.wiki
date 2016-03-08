@@ -1,8 +1,8 @@
 # Anleitungen für den Zusammenbau
 
 ## [WLANCROC-Recycling - eine Lok soll fahren](eine-Lok-soll-fahren)
-Eine Anleitung, wie man mit den alten WLANCROC-Komponenten doch noch zu einer fahrbereiten Lok kommt
-[UC02-Verbindungen](UC02-Verbindungen)
+Eine Anleitung, wie man mit den alten WLANCROC-Komponenten doch noch zu einer fahrbereiten Lok kommt.
+
 
 # Software
 
