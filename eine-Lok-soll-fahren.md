@@ -39,7 +39,9 @@ Vor dem Zusammenbau sollte man sich einen Überblick über die Komponenten und A
 
 > UC02: BrownOut-Detection aktiv?
 
-> Einsatz Level-Konverter wo/wann notwendig
+> Einsatz Level-Konverter wo/wann notwendig, alternative zum Spannungsteiler
+
+> Spannungsteiler für ADC - Berechnung
 
 > GBT: threads
 
