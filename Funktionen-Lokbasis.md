@@ -19,9 +19,9 @@ könnten aber derzeit auch anderweitig verwendet werden.
 
 Für die PWM können folgende Frequenzen gewählt werden:
 
-	Frequenztabelle (Phase correct PWM):
-	
-| Modus-Nummer | Hz | Auflösung |  (2^n Geschwindigkeitsstufen)
+#### Frequenztabelle (Phase correct PWM):
+
+| Modus-Nummer | Hz | Auflösung |
 |---|---------|-------|
 | 1 |   122Hz | 10bit |
 | 2 |   245Hz |  9bit |
