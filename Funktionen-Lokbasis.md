@@ -5,7 +5,7 @@ _______ Dokument ist noch in Arbeit _________
 Stand: atmega-loco-firmware-lokbasis Version 4
 
 Hardware: [Mikrocontrollermodul UC02 mit ATMega2561](UC02)    
-Software: [atmega-loco-firmware-lokbasis](atmega-loco-firmware-lokbasis)    
+Software: [atmega-loco-firmware-lokbasis](../atmega-loco-firmware-lokbasis)    
 Vorbelegung der Hardware-Pins: [UC02 Belegung lokbasis](UC02-Belegung-lokbasis)    
 
 ## Allgemeines
