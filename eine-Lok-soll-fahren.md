@@ -47,3 +47,7 @@ Vor dem Zusammenbau sollte man sich einen Überblick über die Komponenten und A
 
 > Einbau Motorsensor (für später): http://www.gartenbahntechnik.de/forum/viewtopic.php?f=33&t=44
 
+
+##Software
+
+* * [Funktionen der Lok-Firmware](Funktionen-Lokbasis)
