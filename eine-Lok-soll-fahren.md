@@ -50,4 +50,4 @@ Vor dem Zusammenbau sollte man sich einen Überblick über die Komponenten und A
 
 ##Software
 
-* * [Funktionen der Lok-Firmware](Funktionen-Lokbasis)
+* [Funktionen der Lok-Firmware](Funktionen-Lokbasis)
