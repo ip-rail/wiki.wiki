@@ -21,17 +21,19 @@ Für die PWM können folgende Frequenzen gewählt werden:
 
 	Frequenztabelle (Phase correct PWM):
 	
-	Modus Nummer, Hz, Auflösung (2^n Geschwindigkeitsstufen)
-	1: 122Hz		10bit
-	2: 245Hz		9bit
-	3: 490Hz		8bit
-	4: 977Hz		10bit
-	5: 1957Hz		9bit
-	6: 3921Hz		8bit
-	7: 7820Hz		10bit
-	8: 15656Hz		9bit
-	9: 31372Hz		8bit
-	
+| Modus-Nummer | Hz | Auflösung |  (2^n Geschwindigkeitsstufen)
+|---|---------|-------|
+| 1 |   122Hz | 10bit |
+| 2 |   245Hz |  9bit |
+| 3 |   490Hz |  8bit |
+| 4 |   977Hz | 10bit |
+| 5 |  1957Hz |  9bit |
+| 6 |  3921Hz |  8bit |
+| 7 |  7820Hz | 10bit |
+| 8 | 15656Hz |  9bit |
+| 9 | 31372Hz |  8bit |
+
+Auflösung = 2^n Geschwindigkeitsstufen (10bit -> 1024, 9bit -> 512, 8bit -> 256).    
 Als Standardwert wird Mode 8: 15656Hz verwendet. Die anderen Modi können per Softwarebefehl gewählt werden. [siehe: Befehle]     
 Es werden generell zur Steuerung 1024 Geschwindigkeitsstufen verwendet. Für die Modi mit 8 oder 8bit wird der Wert in der Lok umgerechnet.
 
