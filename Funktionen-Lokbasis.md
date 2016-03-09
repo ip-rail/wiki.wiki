@@ -1,10 +1,12 @@
 # Funktionen atmega-loco-firmware-lokbasis mit UC02
 
+_______ Dokument ist noch in Arbeit _________
+
 Stand: atmega-loco-firmware-lokbasis Version 4
 
-Hardware: [Mikrocontrollermodul UC02 mit ATMega2561](UC02)
-Software: [atmega-loco-firmware-lokbasis](atmega-loco-firmware-lokbasis)
-Vorbelegung der Hardware-Pins: [UC02 Belegung lokbasis](UC02-Belegung-lokbasis)
+Hardware: [Mikrocontrollermodul UC02 mit ATMega2561](UC02)    
+Software: [atmega-loco-firmware-lokbasis](atmega-loco-firmware-lokbasis)    
+Vorbelegung der Hardware-Pins: [UC02 Belegung lokbasis](UC02-Belegung-lokbasis)    
 
 ## Allgemeines
 Die Software atmega-loco-firmware-lokbasis läuft derzeit nur mit dem Mikrocontrollermodul UC02 und benötigt, um sinnvoll eingesetzt zu werden, noch ein WLAN-Modul (Wiznet, Raspberry Pi, ESP8266) und ein H-Brückenmodul zur Ansteuerung der Lok-Motoren. 
@@ -30,7 +32,8 @@ Für die PWM können folgende Frequenzen gewählt werden:
 	8: 15656Hz		9bit
 	9: 31372Hz		8bit
 	
-Als Standardwert wird Mode 8: 15656Hz verwendet. Die anderen Modi können per Softwarebefehl gewählt werden. [siehe: Befehle]
+Als Standardwert wird Mode 8: 15656Hz verwendet. Die anderen Modi können per Softwarebefehl gewählt werden. [siehe: Befehle]     
+Es werden generell zur Steuerung 1024 Geschwindigkeitsstufen verwendet. Für die Modi mit 8 oder 8bit wird der Wert in der Lok umgerechnet.
 
 Hallsensoren-Eingänge für die Motoren zur Umdrehungsmessung sind reserviert, die Funktion ist aber in der Software noch nicht implementiert.
 
@@ -38,10 +41,13 @@ Hallsensoren-Eingänge für die Motoren zur Umdrehungsmessung sind reserviert, d
 Der Fehlerstatus des H-Brückenmoduls PHB01 wird ausgewertet. Der Fehlerstatus wird an das Steuerungsprogramm gemeldet. 
 
 Statuscodes mit nur einem PHB01:
-0 OK (wird nicht gemeldet)
-1 Übertemperatur am Steuerchip
-2 Kurzschluß
-3 Versorgungsspannung zu gering
+
+| Code | Bedeutung |
+|------|-----------|
+| 0 | OK (wird nicht gemeldet) |
+| 1 | Übertemperatur am Steuerchip |
+| 2 | Kurzschluß |
+| 3 | Versorgungsspannung zu gering |
 
 Sollten einmal 2 H-Brücken unterstützt werden:
 Der Statuscode ist ein Byte, dessen unterstes Bit Motor1-Fehlerbit1 ist, dann kommt Motor1-Fehlerbit2, Motor2-Fehlerbit1 und  Motor2-Fehlerbit2
