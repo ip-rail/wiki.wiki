@@ -32,7 +32,7 @@ Für die PWM können folgende Frequenzen gewählt werden:
 | 8 | 15656Hz |  9bit |
 | 9 | 31372Hz |  8bit |
 
-Auflösung = 2^n Geschwindigkeitsstufen (10bit -> 1024, 9bit -> 512, 8bit -> 256).    
+Auflösung = 2ⁿ Geschwindigkeitsstufen (10bit -> 1024, 9bit -> 512, 8bit -> 256).    
 Als Standardwert wird Mode 8: 15656Hz verwendet. Die anderen Modi können per Softwarebefehl gewählt werden. [siehe: Befehle]     
 Es werden generell zur Steuerung 1024 Geschwindigkeitsstufen verwendet. Für die Modi mit 8 oder 8bit wird der Wert in der Lok umgerechnet.
 
