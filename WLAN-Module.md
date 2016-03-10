@@ -3,8 +3,9 @@ In der Grundversion wird das WLAN-Modul nur als transparente Datenschleuse zur s
 
 
 ## Vewendbare Module
+* [Wiznet Wiz610wi](WLANmodul-Wiznet-Wiz610wi) (nur Datenschleuse)
 * [Espressif ESP8266](ESP8266)
-* RN131, RN171
+* RN131, RN171 (nur Datenschleuse)
 * Raspberry Pi als WLAN-Modul 
 
 ## Am Radar
