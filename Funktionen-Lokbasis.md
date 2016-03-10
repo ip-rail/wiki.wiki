@@ -60,23 +60,22 @@ Die Fuktion ist im aktuellen Softwarestand noch nicht aktiv.
 
 
 ## Serielle Schittstellen
-UART_BAUDRATE_WLAN	38400 (8N1) derzeit fix eingestellt
+UART_BAUDRATE_WLAN 38400 (8N1) derzeit fix eingestellt
 
 ### UART0
-Bootloader
+Bootloader-Funktion zum Update der Firmware.
 
 Bei Verwendung eines Raspberry Pi als WLAN-Modul sollte es an den Bootloader-UART angeschlossen werden,
-denn dann kann vom Raspi aus gleich die Bootloader-Funktion zum Flashen verwendet werden. Dafür wird aber ein eigener Firmware-Stand benötigt.
+denn dann kann vom Raspi aus gleich die Bootloader-Funktion zum Flashen verwendet werden. Dafür wird aber ein angepasster Firmware-Stand benötigt.
 
 
 ### UART1
-WLAN-Modul
+An dieser Schnittestelle wird das WLAN-Modul angeschlossen, das die Kommandos vom und zum WLAN weiterleitet.
 
 
 ## I2C 
-Der ATMega2561 ist als I2C-Master konfiguriert
-Port D Pins D0,D1 aber ebenso auf extra-Leiste herausgeführt.
-Was kann angeschlossen werden? ->LED-Controller
+Der ATMega2561 ist als I2C-Master konfiguriert. Derzeit wird nur der [LED-Controller](PLED01) an I2C-Adresse e(hex) angesprochen. Grundsätzlich kann man aber noch unzählige weiter I2C-Slave-Chips an den Bus anbinden (über 100 Adressen sind frei). Das können Sensoren oder auch Slave-Mikrocontroller sein, die Spezial-aufgaben übernehmen. 
+
 generischer Befehl? [noch nicht eingebaut]
 
 SCL_CLOCK = 50kHz [-> umstellen auf 100kHz?]
