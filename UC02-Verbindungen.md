@@ -42,7 +42,7 @@ Kann mit einem Flachbandkabel mit 10poligen Steckern direkt zum ULN2803 Board ve
 Dabei werden PC0-PC7 und GND direkt verbinden (Pin 10 [5V] ist am ULN2803 Modul nicht beschalten und wird nicht benötigt). "+" am ULN2803 Modul ist das gemeinsame "+" der Freilaufdioden für induktive Lasten (→ mit der höchsten Versorgungsspannung der mit dem ULN2803 geschalteten Komponenten verbinden).
 
 ## Port D
-* Die I2C-Signale liegen auf PD0 + PD1, sie sind aber auf der Oberseite des Boards auf einer eigener Pin-Reihe zusammen mit 5V + GND herausgeführt - braucht als nicht vom Port D abgegriffen werden!
+* Die I2C-Signale liegen auf PD0 + PD1, sie sind aber auf der Oberseite des Boards auf einer eigener Pin-Reihe zusammen mit 5V + GND herausgeführt - braucht als nicht vom Port D abgegriffen werden! Der Extra-I2C-Stecker ist praktischer, da von dort 1:1 alle benötigten Signale zB. zum LED-Controller weiterverbunden werden können (und von dort weiter, falls benötigt).
 * PD2(RX), PD3(TX) zum WLAN-Modul Achtung: möglicherweise ist eine Pegelwandlung notwendig!
 * PD7 Blink-Pin für die Testphase - hiermit kann eine LED geschalten werden
 
