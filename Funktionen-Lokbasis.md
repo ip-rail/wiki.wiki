@@ -82,16 +82,24 @@ SCL_CLOCK = 50kHz [-> umstellen auf 100kHz?]
 
 
 ## ADC
-Per Softwarebefehl konfigurierbar. Derzeit ist nur ADC0 zur Messung der Schienenspannung (fix) aktiv [Spannungsteiler!]
-ADC0 - ADC7 möglich. Die Konfiguration ist im aktuellen Software-Stand noch nicht enthalten.
+Es stehen 8 Eingänge (ADC0 - ADC7) zur Spannungsmessung zur Verfügung, die per Softwarebefehl aktiviert werden können. Die gemessenen Werte werden sekündlich an das Steuerungsgerät übertragen. Derzeit ist nur ADC0 zur Messung der Schienenspannung (fix) aktiv [Spannungsteiler!] Die Konfiguration ist im aktuellen Software-Stand noch nicht enthalten.
+Mögliche Anwendungsfälle sind zB. [Strom Sensoren](Strom-Sensoren), die die Stromaufnahme der Antriebseinheiten oder der gesamten Lok messen. Es kan sein, dass einige diser Eingänge zukünftig für Firmware-interne Funktionen verwendet werden. Dann werden sie zur Konfiguration aber auch nicht angeboten. Das ist dann für den Benutzer ersichtlich.
+
+## GPIOs
+Freie Pins sind per Softwarebefehl als Schalter (ein/aus) konfigurierbar. Bereits verwendete Pins werden zur Konfiguration nicht angeboten. Die Fuktion ist im aktuellen Softwarestand noch nicht aktiv. Ausnahme: Das Schalten der Pins auf Port C funktioniert bereits (egal ob mit ULN2803 oder ohne).
+
+## ULN2803
+Die Pins von Port C sind bereits zum Schalten vorkonfiguriert (siehe: Schaltbefehl) und für den Anschluß des ULN2803 Adapterboards vorgesehen. Der ULN2803 bietet folgende Vorteile: er vestärkt die Mikrocontroller-Ausgänge, die selbst nur sehr geringe Ströme liefern können (ca. 10mA, das reicht gerade für eine kleine LED) auf max. 500mA Dauerstrom pro Kanal (Details im [Modul Handbuch](http://www.shop.display3000.com/media/docs/p017b-manual--v1.0-de.pdf) beachten!), dazu können beliebige Spannungen bis 50V geschalten werden und induktive Lasten wie zB. Relais-Spulen sind auch kein Problem.
+
+Selbstverständlich kann jeder beliebige GPIO auch mit einem LogicLevel-MosFET hochgerüstet werden, aber der ULN2803 als nackter Chip im DIL-Gehäuse (= mit echten Beinchen) (in Kombination mit einer kleinen Lochraster-Platine) ist günstig(!), robust und einfach einsetzbar. 
 
 
 ## Servo
-Per Softwarebefehl konfigurierbar. 2 Modi 6-8 Servos möglich [-> checken, wieviel genau!]
+Freie Pins können auch zur Generierung eines Servo-Signals konfiguriert werden. Die Fuktion ist im aktuellen Softwarestand noch nicht aktiv. Es sind maximal 6 Servo-Pins vorgesehen (mehr wären möglich, falls der Bedarf besteht). Für die Servo-Funktion gibt es 2 Betriebsarten:
+* Mode 0: für jedes Servosignal wird ein eigener GPIO-Pin verwendet
+* Mode 1: alle Signale werden an einem einzigen GPIO-Pin ausgeben, an dem ein Kreiszähler-IC hängt
 
 
-## ULN2803
-Schaltbefehl
 
 
 ## LED-Controller
@@ -100,8 +108,6 @@ I2C-Adresse des LED-Controller PCA9622 0x0e
 Im aktuellen Softwarestand ist nur einer ansprechbar.
 
 
-## GPIOs
-Freie Pins sind per Softwarebefehl konfigurierbar. 
 
 
 ## Automatischer Stop bei Verbindungsverlust
