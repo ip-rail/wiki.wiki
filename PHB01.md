@@ -19,6 +19,9 @@ Das PHB01 ist mit diskreten MOSFETs und dem Controller-Chip [Allegro A3941](http
 * [Allegro A3941 Datenblatt](http://www.allegromicro.com/~/media/Files/Datasheets/A3941-Datasheet.ashx)
 
 ## Anschluss
+* [PHB01 Verbindungen](PHB01-Verbindungen)
+
+
 
 ## Ansteuerung
 
