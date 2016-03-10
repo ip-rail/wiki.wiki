@@ -1,6 +1,5 @@
 # Funktionen atmega-loco-firmware-lokbasis mit UC02
 
-_______ Dokument ist noch in Arbeit _________
 
 Stand: atmega-loco-firmware-lokbasis Version 4
 
