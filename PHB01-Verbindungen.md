@@ -18,5 +18,8 @@
 * Zwischen V+ und GND sowie zwischen A und B können (besonders im Problemfall) größere Ströme im Berech von mehren Ampere fließen. Daher sollten für diese Leitungen größere Kabel-Querschnitte (mindestens 0,5mm² oder 0,7mm²) verwendet werden.
 
 
+## Sonstiges
 
+* Elko einlöten nicht vergessen! (siehe [Modul Handbuch](http://www.shop.display3000.com/media/docs/manual-phb01-02_v2.01.pdf) - unbedingt lesen!)
+* Bei Anschluss des Motors auf den kleinen Kondensator achten, der genau vor den Anschlüssen A und B sehr ungünstig plaziert ist! Dort darf zwischen Kondensatoranschlüssen und Motorleitungen keine Verbindung entstehen.
 
