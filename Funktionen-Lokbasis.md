@@ -85,6 +85,7 @@ SCL_CLOCK = 50kHz [-> umstellen auf 100kHz?]
 Es stehen 8 Eingänge (ADC0 - ADC7) zur Spannungsmessung zur Verfügung, die per Softwarebefehl aktiviert werden können. Die gemessenen Werte werden sekündlich an das Steuerungsgerät übertragen. Derzeit ist nur ADC0 zur Messung der Schienenspannung (fix) aktiv [Spannungsteiler!] Die Konfiguration ist im aktuellen Software-Stand noch nicht enthalten.
 Mögliche Anwendungsfälle sind zB. [Strom Sensoren](Strom-Sensoren), die die Stromaufnahme der Antriebseinheiten oder der gesamten Lok messen. Es kan sein, dass einige diser Eingänge zukünftig für Firmware-interne Funktionen verwendet werden. Dann werden sie zur Konfiguration aber auch nicht angeboten. Das ist dann für den Benutzer ersichtlich.
 
+
 ## GPIOs
 Freie Pins sind per Softwarebefehl als Schalter (ein/aus) konfigurierbar. Bereits verwendete Pins werden zur Konfiguration nicht angeboten. Die Fuktion ist im aktuellen Softwarestand noch nicht aktiv. Ausnahme: Das Schalten der Pins auf Port C funktioniert bereits (egal ob mit ULN2803 oder ohne).
 
@@ -100,26 +101,15 @@ Freie Pins können auch zur Generierung eines Servo-Signals konfiguriert werden.
 * Mode 1: alle Signale werden an einem einzigen GPIO-Pin ausgeben, an dem ein Kreiszähler-IC hängt
 
 
-
-
 ## LED-Controller
-(über I2C angeschlossen)
-I2C-Adresse des LED-Controller PCA9622 0x0e 
-Im aktuellen Softwarestand ist nur einer ansprechbar.
-
-
+Der LED-Controller PCA9622 wird über I2C angeschlossen. I2C-Adresse des LED-Controller PCA9622 0x0e 
+Im aktuellen Softwarestand ist nurein Exemplar mit der Adresse e(hex) ansprechbar.
 
 
 ## Automatischer Stop bei Verbindungsverlust
-Die Lok-Software ist standardmäßig so eingestellt, dass sie automatisch stoppt, nachdem sie 3 Sekunden lang keine Befehle von der Gegenstelle 
-(Android-Steuerungsgerät) erhalten hat. [Noch nicht eingebaut: Dieses Verhalten kann konfiguriert werden: der Wert für die abzuwartenden Sekunden kann eingestellt werden. 
-0 Sekunden bedeutet: es findet keine Überprüfung statt und die Lok fährt ewig weiter. Das Steuerungsgerät sendet natürlich entsprechende Befehle, 
-auch wenn der Benutzer keine Befehle durch Eingaben erzeugt].
+Die Lok-Software ist standardmäßig so eingestellt, dass sie automatisch stoppt, nachdem sie 3 Sekunden lang keine Befehle von der Gegenstelle (Android-Steuerungsgerät) erhalten hat. [Noch nicht eingebaut: Dieses Verhalten kann konfiguriert werden: der Wert für die abzuwartenden Sekunden kann eingestellt werden. 
+0 Sekunden bedeutet: es findet keine Überprüfung statt und die Lok fährt ewig weiter. Das Steuerungsgerät sendet natürlich entsprechende Befehle, auch wenn der Benutzer keine Befehle durch Eingaben erzeugt].
 
 ## Testsignal
-PD7: Testsignal für LED, an der man erkennen kann, ob das Programm läuft oder irgendwo hängt.
-Die LED blinkt 2,5 mal / Sekunde.
-
-
-
+Der Pin PD7 ist als Testsignal für eine LED konfiguriert, an der man erkennen kann, ob das Programm läuft oder irgendwo hängt. Die LED blinkt 2,5 mal / Sekunde. Blinkt die LED nicht, so läuft auch das Programm der Lok-Firmware nicht.
 
