@@ -30,3 +30,13 @@ Die H-Brücke wird im Wesentlichen über die beiden Signale **Phase** und **PWM*
 Reset muss für den Betreib auf HIGH (5V) gesetzt werden.Das Modul braucht dann ca. 3ms, bis es bereit ist.
 Wird die Reset-Leitung dauerhaft auf LOW (GND) gelegt, geht das Modul in den Sleep-Modus. Mit einem LOW-Impuls (zwischen 0,1µs und 3,5µs) wird das Modul im Fehlerfall zurückgesetzt, wenn es zB. die Motoren wegen eines erkannten Kurzschlusses abgeschalten hat.
 
+### Fehler Rückmeldung
+Über die beiden Ausgänge Error1 und Error2 kann man einen Fehlerzustand der H-Brücke erkennen
+
+| Error1 | Error2 | Zustand |
+|--------|--------|---------|
+|   0    |   0    | OK, kein Fehler |
+|   0    |   1    | Kurzschluß |
+|   1    |   0    | Übertemperatur am Steuerchip |
+|   1    |   1    | Versorgungsspannung zu gering |
+
