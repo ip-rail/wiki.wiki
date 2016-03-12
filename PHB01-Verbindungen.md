@@ -21,5 +21,5 @@
 ## Sonstiges
 
 * Elko einlöten nicht vergessen! (siehe [Modul Handbuch](http://www.shop.display3000.com/media/docs/manual-phb01-02_v2.01.pdf) - unbedingt lesen!)
-* Bei Anschluss des Motors auf den kleinen Kondensator achten, der genau vor den Anschlüssen A und B sehr ungünstig plaziert ist! Dort darf zwischen Kondensatoranschlüssen und Motorleitungen keine Verbindung entstehen.
+* Bei Anschluss des Motors auf den kleinen Kondensator achten, der genau vor den Anschlüssen A und B sehr ungünstig plaziert ist! Dort darf zwischen Kondensatoranschlüssen und Motorleitungen keine Verbindung entstehen. Auch das ist im Modul-Handbuch gut beschrieben!
 
