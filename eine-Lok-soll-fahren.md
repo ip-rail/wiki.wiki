@@ -1,15 +1,16 @@
 # WLANCROC-Recycling - eine Lok soll fahren
 Hier soll gezeigt werden, wie man mit den alten WLANCROC-Komponenten doch noch zu einer fahrbereiten Lok kommt.
 
+***
+
+
+![](https://github.com/ip-rail/wiki/blob/master/images/icons/under_construction2.png)
+
+
+***
+
+
 >Tip: Die Module und Softwarekomponenten sind vielseitig einsetzbar und können neben der Lok auch zu anderen Steuerungszwecken eingesetzt werden.
-
-
-***
-    
-->![](https://github.com/ip-rail/wiki/blob/master/images/icons/under_construction.png)<-
-    
-***
-
 
 ## Vorbereitung
 Vor dem Zusammenbau sollte man sich einen Überblick über die Komponenten und Arbeitsschritte verschaffen.
