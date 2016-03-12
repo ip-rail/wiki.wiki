@@ -54,9 +54,6 @@ Das WLANcroc [H-Brückenmodul PHB01](PHB01) ist grundsätzlich zur Motor-Steueru
 
 ## Offene Punkte
 
-> Entscheidung welche Module verwenden
-> LED-Controller über I2C oder LEDs/Lämpchen über ULN2803
-
 > LEDs Vorwiderstände Strom (-Berechnung)
 
 > Stromaufnahme:
