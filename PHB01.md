@@ -24,7 +24,9 @@ Das PHB01 ist mit diskreten MOSFETs und dem Controller-Chip [Allegro A3941](http
 
 
 ## Ansteuerung
+Die H-Brücke wird im Wesentlichen über die beiden Signale **Phase** und **PWM** gesteuert. Mit Phase wird die Richtung festgelegt (0 oder 1 - vor oder zurück). Das PWM-Signal sind Pulse, über die man die Geschwindigkeit festlegt. Zur Erklärung PWM siehe ([Wikipedia: Pulsweitenmodulation](https://de.wikipedia.org/wiki/Pulsweitenmodulation)) oder das Modul-Handbuch.
 
 ### Reset
-Wird die Reset-Leitung dauerhaft auf LOW (GND) gelegt, geht das Modul in den Sleep-Modus. Mit einem  LOW-Impuls (zwischen 0,1µs und 3,5µs) wird das Modul im Fehlerfall zurückgesetzt, wenn es zB. die Motoren wegen eines erkannten Kurzschlusses abgeschalten hat.
+Reset muss für den Betreib auf HIGH (5V) gesetzt werden.Das Modul braucht dann ca. 3ms, bis es bereit ist.
+Wird die Reset-Leitung dauerhaft auf LOW (GND) gelegt, geht das Modul in den Sleep-Modus. Mit einem LOW-Impuls (zwischen 0,1µs und 3,5µs) wird das Modul im Fehlerfall zurückgesetzt, wenn es zB. die Motoren wegen eines erkannten Kurzschlusses abgeschalten hat.
 
