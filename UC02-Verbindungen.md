@@ -11,7 +11,7 @@ Vom 7. Port (Bezeichnung G) sind nur einzelne Pins als einsame Lötpunkte heraus
 
 Die Numerierung der Pins ist immer gleich der Numerierung der Port-Funktionen. Wenn in der [Belegungstabelle](https://github.com/ip-rail/wiki/wiki/UC02-Belegung-lokbasis) zB. von **PB5**: H-Brücke1 PWM die Rede ist, so ist **P**ort **B** Pin **5** gemeint. Nicht vergessen: immer bei Pin 0 anfangen zu zählen (nicht Pin 1)!
 
-![](../blob/master/images/instructions/uc02_ports.png)
+![](../../blob/master/images/instructions/uc02_ports.png)
 
 ### Belegung des 10poligen Port-Steckers
 Zusammen mit der Pin-Anordnung am 10poligen Stecker ist es also leicht möglich, jede Funktion des Mikrocontrollers am UC02-Board zu lokalisieren.   
