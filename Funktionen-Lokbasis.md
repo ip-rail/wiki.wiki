@@ -21,7 +21,7 @@ Für die PWM können folgende Frequenzen gewählt werden:
 #### Frequenztabelle (Phase correct PWM):
 
 | Modus-Nummer | Hz | Auflösung |
-|---|---------|-------|
+|---|--------:|------:|
 | 1 |   122Hz | 10bit |
 | 2 |   245Hz |  9bit |
 | 3 |   490Hz |  8bit |
@@ -39,19 +39,22 @@ Es werden generell zur Steuerung 1024 Geschwindigkeitsstufen verwendet. Für die
 Hallsensoren-Eingänge für die Motoren zur Umdrehungsmessung sind reserviert, die Funktion ist aber in der Software noch nicht implementiert.
 
 ### Fehlerrückmeldung
-Der Fehlerstatus des H-Brückenmoduls PHB01 wird ausgewertet. Der Fehlerstatus wird an das Steuerungsprogramm gemeldet. 
+Der Fehlerstatus der H-Brückenmodule PHB01 (1 oder 2 Stück, je nach Konfiguration) wird ausgewertet und in einem Fehlerstatus-Byte zusammengefasst an das Steuerungsprogramm gemeldet (sofern ein Fehler vorliegt, also das Byte ungleich ist). 
 
-Statuscodes mit nur einem PHB01:
+#### Fehlerstatusbyte
+| Bit | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+|-----|---|---|---|---|---|---|---|---|
+| Bedeutung für H-Brücke 1 |   |   |   |   |   |   | Fehlerbit2 | Fehlerbit1 |
+| Bedeutung für H-Brücke 2 |   |   |   |   | Fehlerbit2 | Fehlerbit1 |   |   |
 
-| Code | Bedeutung |
-|------|-----------|
-| 0 | OK (wird nicht gemeldet) |
-| 1 | Übertemperatur am Steuerchip |
-| 2 | Kurzschluß |
-| 3 | Versorgungsspannung zu gering |
 
-Sollten einmal 2 H-Brücken unterstützt werden:
-Der Statuscode ist ein Byte, dessen unterstes Bit Motor1-Fehlerbit1 ist, dann kommt Motor1-Fehlerbit2, Motor2-Fehlerbit1 und  Motor2-Fehlerbit2
+#### Bedeutung der Statuscodes einer H-Brücke:
+| Code | Fehlerbit2 | Fehlerbit1 | Bedeutung |
+|:----:|:----------:|:----------:|-----------|
+| 0    | 0          |     0      | OK (wird nicht gemeldet) |
+| 1    | 0          |     1      | Übertemperatur am Steuerchip |
+| 2    | 1          |     0      | Kurzschluß |
+| 3    | 1          |     1      | Versorgungsspannung zu gering |
 
 
 ### Hallsensor Auswertung Motorumdrehungen
