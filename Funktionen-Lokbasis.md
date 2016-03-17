@@ -13,8 +13,39 @@ Die Software atmega-loco-firmware-lokbasis läuft derzeit nur mit dem Mikrocontr
 
 ## Motor
 
-Es werden nur Steuersignale für Motor1 ausgegeben. Die Pins für Motor2 sind in der Belegungstabelle reserviert, 
-könnten aber derzeit auch anderweitig verwendet werden.
+In der Standard-Konfiguration werden nur Steuersignale für 1 H-Brücke ausgegeben. Die Pins für die 2. H-Brücke ("Motor2") sind in der Belegungstabelle reserviert und können per Motor-Konfiguration aktiviert werden.
+
+### Motor-Konfiguration
+Die Motor-Konfiguration wird am Mikrocontroller gespeichert und kann per Befehl [] jederzeit geändert werden. 
+
+Tabelle für das Motor-Konfigurationsbyte:
+
+| Bit | Funktion                           |
+|-----|------------------------------------| 
+| 0   | 2. H-Brücke verwenden              |
+| 1   | Ansteuerungsmodus Bit1             |
+| 2   | Ansteuerungsmodus Bit2             |
+| 3   | Fehlereingänge H-Brücke 1 abfragen |
+| 4   | Fehlereingänge H-Brücke 2 abfragen |
+| 5   | (Motor-Regelung) noch nicht aktiv  |
+| 6   |                                    |
+| 7   |                                    |
+
+Für die einzelnen Bits gilt: die Funktio ist aktiv, wenn das Bit gesetzt (=1) ist.
+
+#### 2. H-Brücke verwenden
+Ist dieses Bit auf 1 gesetzt, so werden die Ein- und Ausgänge und das PWM-Signal für die 2. H-Brücke aktiviert. Derzeit werden die beiden H-Brücken immer gleich angesteuert.
+
+#### Ansteuerungsmodus
+besteht aus 2 Bit (ergibt Werte 0 - 3) und ist für unterschiedliche Ansteuerungsarten der H-Brücken reserviert. Derzeit muss Wert 0 (Ansteuerung für PHB01) eingestellt sein.
+
+#### Fehlereingänge H-Brücke
+Über diese beiden Bits kann die Überprüfung der Fehlerzustände der H-Brücken aktiviert (Bit = 1)  bzw. verhindert (Bit = 0) werden. Im Normalfall sollten die Fehlereingänge aller verwendeten H-Brücken geprüft werden.
+
+#### Motor-Regelung
+Eine Motor-Regelung ist im aktuellen Softwarestand noch nicht enthalten. Mit diesem Bit könnte sie ein- und ausgeschalten werden.
+
+Für den Betrieb mit einer H-Brücke ergibt sich ein Motor-Konfigurationsbyte mit dem Wert 8. Das ist der Standardwert, mit dem die Software ausgeliefert wird. Für den Betrieb mit 2 H-Brücken ist der Wert 25.
 
 Für die PWM können folgende Frequenzen gewählt werden:
 
