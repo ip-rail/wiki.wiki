@@ -2,7 +2,7 @@ Um zu sehen, ob die Software im Mikrocontroller-Modul UC02 ordnungsgemäß ihren
 
 ![](https://github.com/ip-rail/wiki/blob/master/images/instructions/testsignal.png)
 
-Der MC im Bild ist nur symbolisch dargestellt und entspricht nicht dem ATMega2561 am UC02!
+Der MC im Bild ist nur symbolisch dargestellt und entspricht nicht dem ATMega2561 am UC02! Ob der widerstand in der Leitung vor oder nach der LED liegt, ist für seine Funktion nicht relevant. 
 
 
 ## Berechnung Vorwiderstand
