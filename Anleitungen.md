@@ -7,8 +7,8 @@ Eine Anleitung, wie man mit den alten WLANCROC-Komponenten doch noch zu einer fa
 # Software
 
 ## UC02 Firmware
-* (https://github.com/ip-rail/atmega-loco-firmware-lokbasis/releases/latest)
-* [Beschreibung Funktionen der Lok-Firmware](Funktionen-Lokbasis)
+* [Download der Firmware] (https://github.com/ip-rail/atmega-loco-firmware-lokbasis/releases/latest)
+* [Beschreibung der Funktionen](Funktionen-Lokbasis)
 
 ## Android Steuerung
 
