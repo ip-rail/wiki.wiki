@@ -1,7 +1,7 @@
 # Funktionen atmega-loco-firmware-lokbasis mit UC02
 
 
-Stand: atmega-loco-firmware-lokbasis Version 4
+Stand: atmega-loco-firmware-lokbasis Version 5
 
 Hardware: [Mikrocontrollermodul UC02 mit ATMega2561](UC02)    
 Software: [atmega-loco-firmware-lokbasis](../../atmega-loco-firmware-lokbasis)    
@@ -43,7 +43,7 @@ besteht aus 2 Bit (ergibt Werte 0 - 3) und ist für unterschiedliche Ansteuerung
 Über diese beiden Bits kann die Überprüfung der Fehlerzustände der H-Brücken aktiviert (Bit = 1)  bzw. verhindert (Bit = 0) werden. Im Normalfall sollten die Fehlereingänge aller verwendeten H-Brücken geprüft werden.
 
 #### Motor-Regelung
-Eine Motor-Regelung ist im aktuellen Softwarestand noch nicht enthalten. Mit diesem Bit könnte sie ein- und ausgeschalten werden.
+_Eine Motor-Regelung ist im aktuellen Softwarestand noch nicht enthalten_. Mit diesem Bit könnte sie ein- und ausgeschalten werden.
 
 Für den Betrieb mit einer H-Brücke ergibt sich ein Motor-Konfigurationsbyte mit dem Wert 8. Das ist der Standardwert, mit dem die Software ausgeliefert wird. Für den Betrieb mit 2 H-Brücken ist der Wert 25.
 
@@ -67,7 +67,7 @@ Auflösung = 2ⁿ Geschwindigkeitsstufen (10bit -> 1024, 9bit -> 512, 8bit -> 25
 Als Standardwert wird Mode 8: 15656Hz verwendet. Die anderen Modi können per Softwarebefehl gewählt werden. [siehe: Befehle]     
 Es werden generell zur Steuerung 1024 Geschwindigkeitsstufen verwendet. Für die Modi mit 8 oder 8bit wird der Wert in der Lok umgerechnet.
 
-Hallsensoren-Eingänge für die Motoren zur Umdrehungsmessung sind reserviert, die Funktion ist aber in der Software noch nicht implementiert.
+Hallsensoren-Eingänge für die Motoren zur Umdrehungsmessung sind reserviert, _die Funktion ist aber in der Software noch nicht implementiert_.
 
 ### Fehlerrückmeldung
 Der Fehlerstatus der H-Brückenmodule PHB01 (1 oder 2 Stück, je nach Konfiguration) wird ausgewertet und in einem Fehlerstatus-Byte zusammengefasst an das Steuerungsprogramm gemeldet (sofern ein Fehler vorliegt, also das Byte ungleich ist). 
@@ -89,7 +89,7 @@ Der Fehlerstatus der H-Brückenmodule PHB01 (1 oder 2 Stück, je nach Konfigurat
 
 
 ### Hallsensor Auswertung Motorumdrehungen
-Die Fuktion ist im aktuellen Softwarestand noch nicht aktiv.
+_Die Fuktion ist im aktuellen Softwarestand noch nicht aktiv._
 
 
 ## Serielle Schittstellen
@@ -120,7 +120,7 @@ Mögliche Anwendungsfälle sind zB. [Strom Sensoren](Strom-Sensoren), die die St
 
 
 ## GPIOs
-Freie Pins sind per Softwarebefehl als Schalter (ein/aus) konfigurierbar. Bereits verwendete Pins werden zur Konfiguration nicht angeboten. Die Fuktion ist im aktuellen Softwarestand noch nicht aktiv. Ausnahme: Das Schalten der Pins auf Port C funktioniert bereits (egal ob mit ULN2803 oder ohne).
+Freie Pins sind per Softwarebefehl als Schalter (ein/aus) konfigurierbar. Bereits verwendete Pins werden zur Konfiguration nicht angeboten. _Die Fuktion ist im aktuellen Softwarestand noch nicht aktiv._ Ausnahme: Das Schalten der Pins auf Port C funktioniert bereits (egal ob mit ULN2803 oder ohne).
 
 ## ULN2803
 Die Pins von Port C sind bereits zum Schalten vorkonfiguriert (siehe: Schaltbefehl) und für den Anschluß des ULN2803 Adapterboards vorgesehen. Der ULN2803 bietet folgende Vorteile: er vestärkt die Mikrocontroller-Ausgänge, die selbst nur sehr geringe Ströme liefern können (ca. 10mA, das reicht gerade für eine kleine LED) auf max. 500mA Dauerstrom pro Kanal (Details im [Modul Handbuch](http://www.shop.display3000.com/media/docs/p017b-manual--v1.0-de.pdf) beachten!), dazu können beliebige Spannungen bis 50V geschalten werden und induktive Lasten wie zB. Relais-Spulen sind auch kein Problem.
@@ -129,19 +129,19 @@ Selbstverständlich kann jeder beliebige GPIO auch mit einem LogicLevel-MosFET h
 
 
 ## Servo
-Freie Pins können auch zur Generierung eines Servo-Signals konfiguriert werden. Die Fuktion ist im aktuellen Softwarestand noch nicht aktiv. Es sind maximal 6 Servo-Pins vorgesehen (mehr wären möglich, falls der Bedarf besteht). Für die Servo-Funktion gibt es 2 Betriebsarten:
+Freie Pins können auch zur Generierung eines Servo-Signals konfiguriert werden. _Die Fuktion ist im aktuellen Softwarestand noch nicht aktiv_. Es sind maximal 6 Servo-Pins vorgesehen (mehr wären möglich, falls der Bedarf besteht). Für die Servo-Funktion gibt es 2 Betriebsarten:
 * Mode 0: für jedes Servosignal wird ein eigener GPIO-Pin verwendet
 * Mode 1: alle Signale werden an einem einzigen GPIO-Pin ausgeben, an dem ein Kreiszähler-IC hängt
 
 
 ## LED-Controller
 Der LED-Controller PCA9622 wird über I2C angeschlossen. I2C-Adresse des LED-Controller PCA9622 0x0e 
-Im aktuellen Softwarestand ist nurein Exemplar mit der Adresse e(hex) ansprechbar.
+Im aktuellen Softwarestand ist nur ein Exemplar mit der Adresse e(hex) ansprechbar.
 
 
 ## Automatischer Stop bei Verbindungsverlust
-Die Lok-Software ist standardmäßig so eingestellt, dass sie automatisch stoppt, nachdem sie 3 Sekunden lang keine Befehle von der Gegenstelle (Android-Steuerungsgerät) erhalten hat. [Noch nicht eingebaut: Dieses Verhalten kann konfiguriert werden: der Wert für die abzuwartenden Sekunden kann eingestellt werden. 
-0 Sekunden bedeutet: es findet keine Überprüfung statt und die Lok fährt ewig weiter. Das Steuerungsgerät sendet natürlich entsprechende Befehle, auch wenn der Benutzer keine Befehle durch Eingaben erzeugt].
+Die Lok-Software ist standardmäßig so eingestellt, dass sie automatisch stoppt, nachdem sie 3 Sekunden lang keine Befehle von der Gegenstelle (Android-Steuerungsgerät) erhalten hat. Dieses Verhalten kann konfiguriert werden: der Wert für die abzuwartenden Sekunden kann eingestellt werden. 
+0 Sekunden bedeutet: es findet keine Überprüfung statt und die Lok fährt ewig weiter. Das Steuerungsgerät sendet natürlich entsprechende Befehle, auch wenn der Benutzer keine Befehle durch Eingaben erzeugt.
 
 ## Testsignal
 Der Pin PD7 ist als Testsignal für eine LED konfiguriert, an der man erkennen kann, ob das Programm läuft oder irgendwo hängt. Die LED blinkt 2,5 mal / Sekunde. Blinkt die LED nicht, so läuft auch das Programm der Lok-Firmware nicht.
