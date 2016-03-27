@@ -14,6 +14,7 @@ Markdown ist eine einfache Möglichkeit, simple Texte mithilfe von einigen Sonde
 * [Mastering Markdown] (https://guides.github.com/features/mastering-markdown/)
 * [Markdown Grundlagen] (https://help.github.com/articles/markdown-basics/)
 * [GitHub-spezifische Markdown Erweiterungen] (https://help.github.com/articles/github-flavored-markdown/)
+* [Markdown Tabellengenerator] (http://www.tablesgenerator.com/markdown_tables#)
 
 ##Links
 * Links auf andere Internet-Seiten/Github-Seiten sehen so aus: `[beliebiger Titel](https://help.github.com/articles/relative-links-in-readmes/info.htm)`
