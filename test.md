@@ -387,3 +387,5 @@
     <td></td>
   </tr>
 </table>
+
+i, o Spalten: in (empfangen), out (senden)
