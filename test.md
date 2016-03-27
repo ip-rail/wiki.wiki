@@ -3,7 +3,7 @@
     <th>Befehl</th>
     <th colspan=2>UC02</th>
     <th colspan=2>Raspi</th>
-    <th colspan=2>Android</th>
+    <th colspan=2>Andro</th>
     <th>Beschreibung</th>
   </tr>
   <tr>
