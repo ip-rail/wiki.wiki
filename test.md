@@ -8,12 +8,12 @@
   </tr>
   <tr>
     <td></td>
-    <td>empf</td>
-    <td>send</td>
-    <td>empf</td>
-    <td>send</td>
-    <td>empf</td>
-    <td>send</td>
+    <td>i</td>
+    <td>o</td>
+    <td>i</td>
+    <td>o</td>
+    <td>i</td>
+    <td>o</td>
     <td></td>
   </tr>
   <tr>
