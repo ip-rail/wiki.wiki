@@ -3,17 +3,17 @@
     <th>Befehl</th>
     <th colspan=2>UC02</th>
     <th colspan=2>Raspi</th>
-    <th colspan=2>Andro</th>
+    <th colspan=2>Android</th>
     <th>Beschreibung</th>
   </tr>
   <tr>
     <td></td>
-    <td>i</td>
-    <td>o</td>
-    <td>i</td>
-    <td>o</td>
-    <td>i</td>
-    <td>o</td>
+    <td>empf</td>
+    <td>send</td>
+    <td>empf</td>
+    <td>send</td>
+    <td>empf</td>
+    <td>send</td>
     <td></td>
   </tr>
   <tr>
