@@ -394,3 +394,16 @@ zwischen Android Steuerungsprogramm WBcontrol und [atmega-loco-firmware-lokbasis
 </table>
 
 i, o Spalten: in (empfangen), out (senden)
+
+
+## Macro Befehle
+
+| Befehl | Beschreibung |
+|--------|--------------|
+| <#*>   | Kennzeichnung für einen Macro Befehl * → muß in der Controller Software ausgewertet werden (wird nicht zur Lok gesendet)|
+| <#Ziel:*name*> | Ziel der weiteren Befehle des Macros setzen. name muß ein gültiger Devicename sein. Wird der <#Ziel:name> Befehl nicht angegeben, wird bei Macros das aktuell zu steuernde Device verwendet, bei WBevents und RFIDs das jeweils vorgesehene Device |
+| <#ZielReset> | Ziel der weiteren Befehle des Macros werden wieder auf den ursprünglichen Wert gesetzt (bei Macros das aktuell zu steuernde Device, bei WBevents und RFIDs das jeweils vorgesehene Device) |
+| <#wait:modus:*> | Warten. modus: s = Sekunden, ms = Millisekunden, auf definierte Ereignisse (svw, srw, stop, RFID). (svw, srw, RFID wurde noch nicht implementiert!) Beispiele: 2 Sekunden warten: <#wait:s:2>, auf Lok-Stop warten: <#wait:stop> |
+
+
+ 
