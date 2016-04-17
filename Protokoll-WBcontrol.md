@@ -69,7 +69,7 @@ zwischen Android Steuerungsprogramm WBcontrol und [atmega-loco-firmware-lokbasis
     <td></td>
     <td>●</td>
     <td>●</td>
-    <td>Tennen der Netzwerkverbindung wird signalisiert</td>
+    <td>Trennen der Netzwerkverbindung wird signalisiert</td>
   </tr>
   <tr>
     <td>&lt;error:motor:errorcode&gt;</td>
