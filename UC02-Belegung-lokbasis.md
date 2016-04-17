@@ -22,7 +22,7 @@ Die Belegung des UC02 Mikrocontroller Boards für die OpenSource Variante [atmeg
 | Pin  | Funktion | Verwendung          |
 | ---- | -------- | ------------------- |
 | PB0  | SS (SPI) / PCINT0 | SPI wird derzeit nicht benutzt |
-| PB1  | SCK (SPI) / PCINT1 | |
+| PB1  | SCK (SPI) / PCINT1 | (auch ISP) |
 | PB2  | MOSI (SPI) / PCINT2 | |
 | PB3  | MISO (SPI) / PCINT3 | |
 | PB4  | Timer2, 8bit OC2A / PCINT4 |  
