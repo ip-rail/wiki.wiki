@@ -1,5 +1,6 @@
 # Programm Doku WBcontrol Android
 
+![](https://github.com/ip-rail/wiki/blob/master/images/icons/under_construction2.png)
 
 ## Inhalt:
 
@@ -38,12 +39,16 @@ Nach dem Programmstart erhält man die Verbindungs-Liste zur Auswahl. Diese List
 Wenn sich Loks über das Netzwerk beim Controller melden (per UDP), werden sie in der Liste angezeigt, sobald eine Meldung empfangen wurde (sofern die Lok das unterstützt). 
 Es können aber auch im Programm beliebige Loks (mit Namen und IP-Adresse) vor-erfasst werden. 
 
+![Programmstart](https://github.com/ip-rail/wiki/blob/master/images/progdocwbc/startup.png)
+
 Als ersten Eintrag in der Liste schlägt das Programm eine frei editierbare IP-Adresse vor, die ebenfalls im Programm vorbelegt werden kann. Will man diese als Verbindung auswählen, so muss man lange auf die IP-Adresse klicken. Klickt man sie nur kurz an, wird die Editierfunktion aktiv. 
 
 Ein weiterer besonderer Eintrag in der Liste ist “nicht verbinden”. Über diesen Punkt gelangt man weiter ins Programm, ohne sofort eine Verbindung zu einer Lok herzustellen. 
 Die Verbindung zu einer Lok kann man auch noch im Steuerungsbereich herstellen, in den man gelangt, nachdem ein Eintag der Liste ausgewählt wurde. 
 
+Beim ersten Start oder wenn man sich mit den Nutzungsbedingungen noch nicht einverstanden erklärt hat, erscheint auch noch der Dialog, der über die Nutzungsbestimmungen und die Software-Lizenz aufklärt. 
 
+![Programmstart](https://github.com/ip-rail/wiki/blob/master/images/progdocwbc/startup_nb.png)
 
 
 ## Zur Bildschirmaufteilung
