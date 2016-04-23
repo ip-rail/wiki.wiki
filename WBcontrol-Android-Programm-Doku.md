@@ -54,7 +54,11 @@ Beim ersten Start oder wenn man sich mit den Nutzungsbedingungen noch nicht einv
 ## Zur Bildschirmaufteilung
 
 Gestartet wird mit der Anzeige der Lok-Steuerung. Je nach Bildschirmgröße wird nur einer oder mehrere verschiedene Funktionsbereiche nebeneinander angezeigt.
-Auf einem Smartphone wird normalerweise immer nur ein Funktionsbereich angezeigt. Auf Tablets (je nach Bildschirmgröße) sind 2 Bereiche nebeneinander (im Hochformat: untereinander) Standard.
+Auf einem Smartphone wird normalerweise immer nur ein Funktionsbereich angezeigt.
+![Smartphone](https://github.com/ip-rail/wiki/blob/master/images/progdocwbc/control_single_hoch.png)
+
+Auf Tablets (je nach Bildschirmgröße) sind 2 Bereiche nebeneinander (im Hochformat: untereinander) Standard.
+![Tablet](https://github.com/ip-rail/wiki/blob/master/images/progdocwbc/control_dual.png)
 Diese Bereichsaufteilung lässt sich in den Einstellungen auch erzwingen und umkonfigurieren.
 Anfangseinstellung für Tablets ist links: Lok-Steuerung und rechts: der Action-Berech mit den frei definierbaren Buttons (im Programm "ActionElemente" genannt).
 Werden 2 Bereiche verwendet, so ist immer die Lok-Steuerung dabei. Der 2. Bereich läßt sich frei wählen.
