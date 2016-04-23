@@ -46,7 +46,7 @@ Als ersten Eintrag in der Liste schlägt das Programm eine frei editierbare IP-A
 Ein weiterer besonderer Eintrag in der Liste ist “nicht verbinden”. Über diesen Punkt gelangt man weiter ins Programm, ohne sofort eine Verbindung zu einer Lok herzustellen. 
 Die Verbindung zu einer Lok kann man auch noch im Steuerungsbereich herstellen, in den man gelangt, nachdem ein Eintag der Liste ausgewählt wurde. 
 
-Beim ersten Start oder wenn man sich mit den Nutzungsbedingungen noch nicht einverstanden erklärt hat, erscheint auch noch der Dialog, der über die Nutzungsbestimmungen und die Software-Lizenz aufklärt. 
+Beim ersten Start oder wenn man sich mit den Nutzungsbedingungen noch nicht einverstanden erklärt hat, erscheint auch noch der Dialog, der über die Nutzungsbestimmungen und die Software-Lizenz aufklärt (der Lizenztest kann aufgeklappt werden). 
 
 ![Programmstart](https://github.com/ip-rail/wiki/blob/master/images/progdocwbc/startup_nb.png)
 
