@@ -6,8 +6,8 @@
 [Programmstart](#programmstart)     
 [Lok-Steuerung ("Ctrl") ](#lok-steuerung)        
 ["Action"-Bereich](#action-bereich)     
-[Loks](#loks)     
-[Macros](#macros)     
+[Loks](#loks-bereich)     
+[Macros](#macros-bereich)     
 [Test](#test)     
 
 [Einstellungen](#einstellungen)     
