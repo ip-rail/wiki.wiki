@@ -262,7 +262,7 @@ Zur Auswahl stehen:
   * alle verbundenen eines Typs / mehrerer Typen
 
 #### Macrobefehle
-[siehe spezielle Macrobefehle](Protokoll-WBcontrol#macro-befehle)
+[siehe: spezielle Macrobefehle](Protokoll-WBcontrol#macro-befehle)
 
 Für die Macros gibt es einige spezielle Befehle für die Ablauf-Steuerung:
 
@@ -458,7 +458,7 @@ Wurde die Verbindung während der Fahrt getrennt, greift auch hier das "alive"-T
 
 #### Befehle
 
-siehe [Befehle zur Steuerung](Protokoll-WBcontrol#befehle-zur-steuerung)
+siehe: [Befehle zur Steuerung](Protokoll-WBcontrol#befehle-zur-steuerung)
 
 
 ## Internet-Update
