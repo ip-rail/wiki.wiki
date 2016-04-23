@@ -15,6 +15,9 @@ Die Software atmega-loco-firmware-lokbasis läuft derzeit nur mit dem Mikrocontr
 
 In der Standard-Konfiguration werden nur Steuersignale für 1 H-Brücke ausgegeben. Die Pins für die 2. H-Brücke ("Motor2") sind in der Belegungstabelle reserviert und können per Motor-Konfiguration aktiviert werden.
 
+Steuerungsbefehle wie "Geschwindigkeit setzen", Stop oder Richtungswechsel werden so umgesetzt, dass sich die Geschwindigkeit nie abrupt ändert. Auch bei einem Richtungswechsel wird zuerst abgebremst, dann die Richtung gewechselt und wieder auf die ursprüngliche Geschwindigkeit beschleunigt.
+
+
 ### Motor-Konfiguration
 Die Motor-Konfiguration wird am Mikrocontroller gespeichert und kann per Befehl [] jederzeit geändert werden. 
 
