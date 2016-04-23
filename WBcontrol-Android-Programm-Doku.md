@@ -7,7 +7,7 @@
 [Lok-Steuerung ("Ctrl") ](#lok-steuerung)        
 ["Action"-Bereich](#action-bereich)     
 [Loks](#loks-bereich)     
-[Macros](#macros-bereich)     
+[Macros](#macro-bereich)     
 [Test](#test)     
 
 [Einstellungen](#einstellungen)     
