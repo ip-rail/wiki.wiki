@@ -120,7 +120,7 @@ Geschwindigkeitsstufe als schmaler roter Balken angezeigt, solange sie sich von 
 ### Taste "Start" / "Stop"
 
 Alternativ zum Geschwindigkeitsregler kann hier je nach Betriebszustand gestartet oder gestoppt werden. Beim erstmaligen Tippen auf "Start" wird eine Geschwindigkeit von etwa 1/3 
-der Maximalgeschwindigkeit gesetzt. [checken!]
+der Maximalgeschwindigkeit gesetzt.
 
 
 ### Taste Richtungswechsel "<" / ">"
@@ -151,8 +151,7 @@ Startet einen Dialog, über den die Stufe der Geschwindigkeitsrampen für Beschl
 
 ### Taste Trennen
 
-Die Netzwerkverbindung zum aktuell ausgewählten Gerät wird getrennt. Achtung: das Verhalten der Lok nach Verlust der Verbindung ist dabei zu beachten. [siehe alive-Timeout]
-[(siehe: Einstellungen: manuell gesteuerte Lok stoppen bei + Einstellung bei Lok)]
+Die Netzwerkverbindung zum aktuell ausgewählten Gerät wird getrennt. Achtung: das Verhalten der Lok nach Verlust der Verbindung ist dabei zu beachten (siehe: Einstellungen: manuell gesteuerte Lok stoppen bei + Einstellungen der Lok).
 Je nach Einstellung wird die Lok vor dem Trennen auf Geschwindigkeit 0 gestellt.
 
 
@@ -263,7 +262,7 @@ Zur Auswahl stehen:
   * alle verbundenen eines Typs / mehrerer Typen
 
 #### Macrobefehle
-[siehe spezielle Macrobefehle]
+[siehe spezielle Macrobefehle](Protokoll-WBcontrol#macro-befehle)
 
 Für die Macros gibt es einige spezielle Befehle für die Ablauf-Steuerung:
 
@@ -457,22 +456,20 @@ Die Übergabe einer Lok an ein anderes Steuerungsgerät (sinnvoll zB. für Gäst
 Das Trennen der Verbindung wird einer Lok mit der "<bye>" Meldung signalisiert. Danach geht die Lok wieder in die Wartephase über und sendet regelmäßig ihre Identifikationsmeldung über udp. 
 Wurde die Verbindung während der Fahrt getrennt, greift auch hier das "alive"-Timeout und die Lok bleibt stehen.
 
-#### Befehle [siehe Liste]
+#### Befehle
 
+siehe [Befehle zur Steuerung](Protokoll-WBcontrol#befehle-zur-steuerung)
 
 
 ## Internet-Update
-Das Programm ist in der Lage, nach Updates zu suchen und diese auch zu installieren, sofern das Gerät Internet-Zugriff hat.
-Das Programm sucht nach Programmstart bzw. nach Herstellung einer WLAN-Verbindung automatisch nach den Update-Infomationen im Internet. Dieses Verhalten kann in den Einstellungen 
-konfiguriert (eingeschränkt) werden.
+Das Programm ist in der Lage, nach Updates zu suchen und diese auch zu installieren, sofern das Gerät Internet-Zugriff hat. Das Programm sucht nach Programmstart bzw. nach Herstellung einer WLAN-Verbindung automatisch nach den Update-Infomationen im Internet. Dieses Verhalten kann in den Einstellungen konfiguriert (eingeschränkt) werden.
 
 Zur Auswahl für die Konfiguration steht:
    * nicht automatisch suchen (die Suche kann im Test-Menü immer noch manuell angestoßen werden)
    * nur bei WLAN-Verbindung: es wird nur bei einer bestehenden WLAN-Verbindung gesucht, aber nicht über eine Mobilfunk-Verbindung
    * immer: falls irgendeine Verbindung besteht (auch Mobilfunk), wird nach Updates gesucht
 
-Die gespeicherten Daten (Einstellungen, Action Elemente, Macros, manuell angelegte Loks..) bleiben beim Update erhalten. Wird das Programm über die Android-Einstellungen/Apps 
-entfernt, so werden auch die Daten gelöscht!
+Die gespeicherten Daten (Einstellungen, Action Elemente, Macros, manuell angelegte Loks..) bleiben beim Update erhalten. Wird das Programm über die Android-Einstellungen/Apps entfernt, so werden auch die Daten gelöscht!
    
 Es ist geplant, dass zukünftig auch Updates (Firmware) für Loks und etwaige andere Komponenten über das Programm verwaltet und durchgeführt werden können.
 
