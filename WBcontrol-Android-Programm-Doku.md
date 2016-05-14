@@ -450,7 +450,7 @@ Es wird im derzeitigen Zustand außer für die Update-Funktion der Programmstän
   
 #### Verbindungsvorgang
 
-Identifikationsmeldung <iam:typ:name>
+Identifikationsmeldung &lt;iam:typ:name&gt;
 
 Alle Geräte senden (sofern sie dazu in der Lage sind) beim Programmstart einmalig per udp-Broadcast an alle die Identifikationsmeldung <iam:typ:name>, damit sie von anderne Geräten identifiziert werden können.
 Die Loks wiederholen diese Meldung in ihrer Wartephase regelmäßig (alle 10s beim Raspilokserver) solange sie mit keinem Steuerungsgerät verbunden sind. Somit tauchen aufs Gleis gestellte Loks automatisch in der Lok-Liste des Steuerungsgerätes auf (auch, wenn sie dem Steuerungsgerät bisher noch nicht bekannt waren)
@@ -466,7 +466,7 @@ Das Steuerungsgerät erhält zumindest sekündlich Meldungen von der Lok und spe
 Eine Belegt-Meldung einer Lok für andere Steuerungsgeräte (damit die Lok nicht mehr als verfügbar angezeigt wird) ist nicht implementiert, kann aber noch eingeführt werden. Beim Raspilokserver kann eine bestehende Verbindung aber ohnehin nicht gekarpert werden, aber beim wiznet könnte es möglich sein (?)
 Die Übergabe einer Lok an ein anderes Steuerungsgerät (sinnvoll zB. für Gäste) wird es vermutlich auch irgendwann geben.
 
-Das Trennen der Verbindung wird einer Lok mit der "'<bye'>" Meldung signalisiert. Danach geht die Lok wieder in die Wartephase über und sendet regelmäßig ihre Identifikationsmeldung über udp. 
+Das Trennen der Verbindung wird einer Lok mit der "&lt;bye&gt;" Meldung signalisiert. Danach geht die Lok wieder in die Wartephase über und sendet regelmäßig ihre Identifikationsmeldung über udp. 
 Wurde die Verbindung während der Fahrt getrennt, greift auch hier das "alive"-Timeout und die Lok bleibt stehen.
 
 #### Befehle
