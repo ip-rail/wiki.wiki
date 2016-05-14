@@ -327,7 +327,7 @@ Standardmäßig wird nach beim Programmstart bzw. nachdem die WLAN-Verbindung he
    * nur bei WLAN-Verbindung
    * immer
 
-Es besteht immer auch die Möglichkeit, die Update-Ssuche manuell anzustoßen.
+Es besteht immer auch die Möglichkeit, die Update-Suche manuell anzustoßen.
    
 ### Steuerung
 * Speedstufen Standartwert
@@ -466,7 +466,7 @@ Das Steuerungsgerät erhält zumindest sekündlich Meldungen von der Lok und spe
 Eine Belegt-Meldung einer Lok für andere Steuerungsgeräte (damit die Lok nicht mehr als verfügbar angezeigt wird) ist nicht implementiert, kann aber noch eingeführt werden. Beim Raspilokserver kann eine bestehende Verbindung aber ohnehin nicht gekarpert werden, aber beim wiznet könnte es möglich sein (?)
 Die Übergabe einer Lok an ein anderes Steuerungsgerät (sinnvoll zB. für Gäste) wird es vermutlich auch irgendwann geben.
 
-Das Trennen der Verbindung wird einer Lok mit der "<bye>" Meldung signalisiert. Danach geht die Lok wieder in die Wartephase über und sendet regelmäßig ihre Identifikationsmeldung über udp. 
+Das Trennen der Verbindung wird einer Lok mit der "'<bye'>" Meldung signalisiert. Danach geht die Lok wieder in die Wartephase über und sendet regelmäßig ihre Identifikationsmeldung über udp. 
 Wurde die Verbindung während der Fahrt getrennt, greift auch hier das "alive"-Timeout und die Lok bleibt stehen.
 
 #### Befehle
