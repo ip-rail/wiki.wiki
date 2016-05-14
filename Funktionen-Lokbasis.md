@@ -119,7 +119,7 @@ SCL_CLOCK = 50kHz [-> umstellen auf 100kHz?]
 
 ## ADC
 Es stehen 8 Eingänge (ADC0 - ADC7) zur Spannungsmessung zur Verfügung, die per Softwarebefehl aktiviert werden können. Die gemessenen Werte werden sekündlich an das Steuerungsgerät übertragen. Derzeit ist nur ADC0 zur Messung der Schienenspannung (fix) aktiv [Spannungsteiler!] Die Konfiguration ist im aktuellen Software-Stand noch nicht enthalten.
-Mögliche Anwendungsfälle sind zB. [Strom Sensoren](Strom-Sensoren), die die Stromaufnahme der Antriebseinheiten oder der gesamten Lok messen. Es kan sein, dass einige diser Eingänge zukünftig für Firmware-interne Funktionen verwendet werden. Dann werden sie zur Konfiguration aber auch nicht angeboten. Das ist dann für den Benutzer ersichtlich.
+Mögliche Anwendungsfälle sind zB. [Strom Sensoren](Strom-Sensoren), die die Stromaufnahme der Antriebseinheiten oder der gesamten Lok messen. Es kann sein, dass einige diser Eingänge zukünftig für Firmware-interne Funktionen verwendet werden. Dann werden sie zur Konfiguration aber auch nicht angeboten. Das ist dann für den Benutzer ersichtlich.
 
 
 ## GPIOs
