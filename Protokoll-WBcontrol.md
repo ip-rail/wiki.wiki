@@ -353,7 +353,7 @@ zwischen Android Steuerungsprogramm WBcontrol und [atmega-loco-firmware-lokbasis
   </tr>
   <tr>
     <td>&lt;servomove:servo:wert&gt;</td>
-    <td></td>
+    <td>●</td>
     <td></td>
     <td></td>
     <td></td>
