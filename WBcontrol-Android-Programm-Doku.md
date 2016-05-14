@@ -428,10 +428,10 @@ Andere Netzwerkfunktionalitäten werden für die Zukunft nicht ausgeschlossen, s
 Für UDP-Kommunikation werden fix Broadcasts an die Adresse x.x.x.255 des lokalen Netzwerkes durchgeführt (andere Konfigurationen könnten nötig sein - zB. größeres lokales Subnetz).
 Der anfallende Netzwerkverkehr ist minimal. 
 
- * Es werden alle 125ms (8x pro Sekunde) Geschwindigkeitsänderungen und Verbindungs-Check-Meldungen ("<alive>") zur Lok übertragen. Auch wenn man wie wild mit dem Finger über 
+ * Es werden alle 125ms (8x pro Sekunde) Geschwindigkeitsänderungen und Verbindungs-Check-Meldungen ("&lt;alive&gt;") zur Lok übertragen. Auch wenn man wie wild mit dem Finger über 
    die Geschwindigkeitsleiste schrubbt, wird nicht mehr gesendet!
  * Status-Rückmeldungen von der Lok (reale Geschwindigkeit, Spannungs-Messungen) werden sekündlich rückgemeldet [kann sich noch ändern -> Geschwindigkeitsrückmeldung könnte erhöht werden]
- * alle anderen Befehle (inkl. <stop>) werden mit einer max. Verzögerung von 50ms verschickt (da sie nicht gehäuft auftreten)
+ * alle anderen Befehle (inkl. &lt;stop&gt;) werden mit einer max. Verzögerung von 50ms verschickt (da sie nicht gehäuft auftreten)
 
 Es wird im derzeitigen Zustand außer für die Update-Funktion der Programmstände [siehe dort] keine Internet-Kommunikation benötigt. Das Programm telefoniert NICHT nach Hause!
 
@@ -452,15 +452,15 @@ Es wird im derzeitigen Zustand außer für die Update-Funktion der Programmstän
 
 Identifikationsmeldung &lt;iam:typ:name&gt;
 
-Alle Geräte senden (sofern sie dazu in der Lage sind) beim Programmstart einmalig per udp-Broadcast an alle die Identifikationsmeldung <iam:typ:name>, damit sie von anderne Geräten identifiziert werden können.
+Alle Geräte senden (sofern sie dazu in der Lage sind) beim Programmstart einmalig per udp-Broadcast an alle die Identifikationsmeldung &lt;iam:typ:name&gt;, damit sie von anderne Geräten identifiziert werden können.
 Die Loks wiederholen diese Meldung in ihrer Wartephase regelmäßig (alle 10s beim Raspilokserver) solange sie mit keinem Steuerungsgerät verbunden sind. Somit tauchen aufs Gleis gestellte Loks automatisch in der Lok-Liste des Steuerungsgerätes auf (auch, wenn sie dem Steuerungsgerät bisher noch nicht bekannt waren)
 Der Raspilokserver hat dieses Verhalten eingebaut. Beim Wiznet Wiz610wi könnte diese udp-Identifikationsmeldung auch "getrickst" werden - es wurde aber in den Softwarestand nicht eingebaut. Daher gibt es beim Wiznet WLAN-Modul kein autoamtisches Auftauchen der Lok.
 
 Diese Funktion ist besonders wichtig und sollte überall eingebaut werden (mit Ausnahme der Altlast Wiznet), da man bei der Lok-Steuerung nicht mit IP-Adressen herumfummeln soll!
 Für Wiznet-Loks gibt es die Möglichkeit, sie manuell mit der IP-Adresse anzulegen.
 
-Wurde vom Steuerungsgerät eine tcp-Verbindung zur Lok aufgebaut, wird vom Steuerungsgerät mehrmals pro Sekunde eine <alive> Meldung an die Lok gesendet, sodass die Lok sofort erkennt, 
-falls die Verbindung nicht mehr besteht. Abhängig vom "alive"-Timeout wird die Lok dann gestoppt, wenn die <alive>-Meldungen weiterhin ausbleiben.
+Wurde vom Steuerungsgerät eine tcp-Verbindung zur Lok aufgebaut, wird vom Steuerungsgerät mehrmals pro Sekunde eine &lt;alive&gt; Meldung an die Lok gesendet, sodass die Lok sofort erkennt, 
+falls die Verbindung nicht mehr besteht. Abhängig vom "alive"-Timeout wird die Lok dann gestoppt, wenn die &lt;alive&gt;-Meldungen weiterhin ausbleiben.
 Das Steuerungsgerät erhält zumindest sekündlich Meldungen von der Lok und sperrt die Steuerungstasten, wenn die Lokverbindung nicht vorhanden ist (während versucht wird, die Verbindung wieder aufzubauen).
 
 Eine Belegt-Meldung einer Lok für andere Steuerungsgeräte (damit die Lok nicht mehr als verfügbar angezeigt wird) ist nicht implementiert, kann aber noch eingeführt werden. Beim Raspilokserver kann eine bestehende Verbindung aber ohnehin nicht gekarpert werden, aber beim wiznet könnte es möglich sein (?)
