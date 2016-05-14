@@ -352,6 +352,16 @@ zwischen Android Steuerungsprogramm WBcontrol und [atmega-loco-firmware-lokbasis
     <td>Servo-Konfiguration setzen. Optionen wie bei servoi</td>
   </tr>
   <tr>
+    <td>&lt;servomove:servo:wert&gt;</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>Servoposition einstellen: servo= Nummer des Servos (1 bis 6). Wert= 0 bis 16000 (minimale bis maximale Position)</td>
+  </tr>
+  <tr>
     <td>&lt;stop&gt;</td>
     <td>●</td>
     <td></td>
