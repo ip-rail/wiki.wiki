@@ -59,6 +59,7 @@ Auf einem Smartphone wird normalerweise immer nur ein Funktionsbereich angezeigt
 
 Auf Tablets (je nach Bildschirmgröße) sind 2 Bereiche nebeneinander (im Hochformat: untereinander) Standard.
 ![Tablet](https://github.com/ip-rail/wiki/blob/master/images/progdocwbc/control_dual.png)
+
 Diese Bereichsaufteilung lässt sich in den Einstellungen auch erzwingen und umkonfigurieren.
 Anfangseinstellung für Tablets ist links: Lok-Steuerung und rechts: der Action-Berech mit den frei definierbaren Buttons (im Programm "ActionElemente" genannt).
 Werden 2 Bereiche verwendet, so ist immer die Lok-Steuerung dabei. Der 2. Bereich läßt sich frei wählen.
@@ -72,6 +73,7 @@ Steuerung verzichten kann). Die Steuerung läuft inzwischen weiter. Sie wird nur
 
 Vom linken Bildschirmrand kann man die Navigationsleiste hereinziehen. Oder man tippt auf das Symbol ganz links in der Kopfleiste, dann öffnet sie sich ebenfalls.
 Darin befinden sich die Funktionen, die man regelmäßig verwendet.
+![Navdrawer](https://github.com/ip-rail/wiki/blob/master/images/progdocwbc/navdrawer.png)
 
 ### Kopfzeile
 
@@ -85,7 +87,9 @@ Hier befinden sich jene Funktionen, die in der sichtbaren Kopfleiste keinen Plat
  * Hilfe
  * Shutdown
 
- Bei älteren Geräten mit Menü-Taste erscheint das Menü nicht in der Kopfleiste. In diesem Fall wird das Menü über die Menü-Taste aufgerufen.
+![Menu](https://github.com/ip-rail/wiki/blob/master/images/progdocwbc/menu.png)
+
+Bei älteren Geräten mit Menü-Taste erscheint das Menü nicht in der Kopfleiste. In diesem Fall wird das Menü über die Menü-Taste aufgerufen.
 
 
 
