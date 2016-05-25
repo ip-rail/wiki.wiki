@@ -10,13 +10,18 @@ Vorbelegung der Hardware-Pins: [UC02 Belegung lokbasis](UC02-Belegung-lokbasis)
 ## Allgemeines
 Die Software atmega-loco-firmware-lokbasis läuft derzeit nur mit dem Mikrocontrollermodul UC02 und benötigt, um sinnvoll eingesetzt zu werden, noch ein WLAN-Modul (Wiznet, Raspberry Pi, ESP8266) und ein H-Brückenmodul zur Ansteuerung der Lok-Motoren. 
 
+## Steuerung
+Die lokbasis-Software wird über das [Protokoll WBcontrol](Protokoll-WBcontrol#befehle-zur-steuerung) gesteuert, das von der gleichnamigen Android-Steuerungssoftware gesprochen wird. 
+
+Steuerungsbefehle wie "Geschwindigkeit setzen", Stop oder Richtungswechsel werden so umgesetzt, dass sich die Geschwindigkeit nie abrupt ändert. Auch bei einem Richtungswechsel wird zuerst abgebremst, dann die Richtung gewechselt und wieder auf die ursprüngliche Geschwindigkeit beschleunigt. Es sollten also, egal welche (eventuell falschen) Steuerungsbefehle man sendet, keine Beschädigungen an der Hardware auftreten.
+
+>Will man eine eigene Steuerungs-Software vewenden, sollte man nur beachten, die Lok nicht mit zu vielen Steueuerungsbefehlen zu "überfluten"! Es ergibt keinen Sinn, die Lok mit hunderten oder gar tausenden Geschwindigkeitsänderungen pro Sekunde zu beschäftigen. Das würde sie nur überfordern. Im WBcontrol-Steuerungsprogramm zB. wird maximal 8x pro Sekunde ein neuer Geschwindigkeitswert übertragen.
+
+
 
 ## Motor
 
 In der Standard-Konfiguration werden nur Steuersignale für 1 H-Brücke ausgegeben. Die Pins für die 2. H-Brücke ("Motor2") sind in der Belegungstabelle reserviert und können per Motor-Konfiguration aktiviert werden.
-
-Steuerungsbefehle wie "Geschwindigkeit setzen", Stop oder Richtungswechsel werden so umgesetzt, dass sich die Geschwindigkeit nie abrupt ändert. Auch bei einem Richtungswechsel wird zuerst abgebremst, dann die Richtung gewechselt und wieder auf die ursprüngliche Geschwindigkeit beschleunigt.
-
 
 ### Motor-Konfiguration
 Die Motor-Konfiguration wird am Mikrocontroller gespeichert und kann per Befehl [] jederzeit geändert werden. 
