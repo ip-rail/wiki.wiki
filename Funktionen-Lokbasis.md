@@ -110,7 +110,7 @@ An dieser Schnittestelle wird das WLAN-Modul angeschlossen, das die Kommandos vo
 
 
 ## I2C 
-Der ATMega2561 ist als I2C-Master konfiguriert. Derzeit wird nur der [LED-Controller](PLED01) an I2C-Adresse e(hex) angesprochen. Grundsätzlich kann man aber noch unzählige weiter I2C-Slave-Chips an den Bus anbinden (über 100 Adressen sind frei). Das können Sensoren oder auch Slave-Mikrocontroller sein, die Spezial-aufgaben übernehmen. 
+Der ATMega2561 ist als I2C-Master konfiguriert. Derzeit wird nur der [LED-Controller](PLED01) an I2C-Adresse e(hex) angesprochen. Grundsätzlich kann man aber noch unzählige weiter I2C-Slave-Chips an den Bus anbinden (über 100 Adressen sind frei). Das können Sensoren oder auch Slave-Mikrocontroller sein, die Spezial-Aufgaben übernehmen. 
 
 generischer Befehl? [noch nicht eingebaut]
 
@@ -133,18 +133,18 @@ Selbstverständlich kann jeder beliebige GPIO auch mit einem LogicLevel-MosFET h
 
 ## Servo
 Freie Pins können auch zur Generierung eines Servo-Signals konfiguriert werden. _Die Fuktion ist im aktuellen Softwarestand noch nicht aktiv_. Es sind maximal 6 Servo-Pins vorgesehen (mehr wären möglich, falls der Bedarf besteht). Für die Servo-Funktion gibt es 2 Betriebsarten:
-* Mode 0: für jedes Servosignal wird ein eigener GPIO-Pin verwendet
-* Mode 1: alle Signale werden an einem einzigen GPIO-Pin ausgeben, an dem ein Kreiszähler-IC hängt
+* Mode 0: für jedes Servosignal wird ein eigener GPIO-Pin verwendet (_wird als ersts realisiert_)
+* Mode 1: alle Signale werden an einem einzigen GPIO-Pin ausgeben, an dem ein Kreiszähler-IC hängt (_kommt bei Bedarf später_)
 
 
 ## LED-Controller
-Der LED-Controller PCA9622 wird über I2C angeschlossen. I2C-Adresse des LED-Controller PCA9622 0x0e 
-Im aktuellen Softwarestand ist nur ein Exemplar mit der Adresse e(hex) ansprechbar.
+Der LED-Controller PCA9622 wird über I2C angeschlossen. Im aktuellen Softwarestand ist nur ein Exemplar mit der I2C-Adresse e(hex) ansprechbar.
 
 
 ## Automatischer Stop bei Verbindungsverlust
 Die Lok-Software ist standardmäßig so eingestellt, dass sie automatisch stoppt, nachdem sie 3 Sekunden lang keine Befehle von der Gegenstelle (Android-Steuerungsgerät) erhalten hat. Dieses Verhalten kann konfiguriert werden: der Wert für die abzuwartenden Sekunden kann eingestellt werden. 
-0 Sekunden bedeutet: es findet keine Überprüfung statt und die Lok fährt ewig weiter. Das Steuerungsgerät sendet natürlich entsprechende Befehle, auch wenn der Benutzer keine Befehle durch Eingaben erzeugt.
+0 Sekunden bedeutet: es findet keine Überprüfung statt und die Lok fährt ewig weiter. 
+Das Steuerungsgerät sendet regelmäßig entsprechende Befehle zur Prüfung der Verbindung, auch wenn der Benutzer keine Befehle durch Eingaben erzeugt.
 
 ## Testsignal
 Der Pin PD7 ist als Testsignal für eine LED konfiguriert, an der man erkennen kann, ob das Programm läuft oder irgendwo hängt. Die LED blinkt 2,5 mal / Sekunde. Blinkt die LED nicht, so läuft auch das Programm der Lok-Firmware nicht.
