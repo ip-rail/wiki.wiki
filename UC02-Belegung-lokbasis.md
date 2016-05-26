@@ -108,7 +108,7 @@ Die Belegung des UC02 Mikrocontroller Boards für die OpenSource Variante [atmeg
 | D    | PD4-7                                       | 5-8                             | 0b11110000 | 240  |
 | E    | PE3-5                                       | 4-6                             | 0b00111000 | 56   |
 | F    | nicht frei (vorerst alle ADCs reserviert)   |                                 | 0b00000000 | 0    |
-| G    | PG0-2,5 (einzelne Pins auf Platine)         | 1-3,5                           | 0b00010111 | 23   |
+| G    | PG0-2,5 (einzelne Pins auf Platine)         | 1-3,5                           | 0b00100111 | 39   |
 
 * die Pins an den Mikrocontrollerports werden von 0-7 numeriert. Zur besseren Verständlichkeit verwenden die Schaltbefehle aber die für Laien verständlichere Numerierung von 1-8!
 
@@ -122,10 +122,10 @@ Die Belegung des UC02 Mikrocontroller Boards für die OpenSource Variante [atmeg
 
 | Timer   | Auflösung | Besonderheiten | Verwendung |
 | ------- | --------- | ------------------- | ---|
-| Timer 0 |	8bit  |	 | Servo-Ansteuerung
-| Timer 1 |	16bit |  | Motor PWM
-| Timer 2 |	8bit  | (RTC wäre möglich) |   |	
-| Timer 3 |	16bit |  |		
+| Timer 0 |	8bit  |	                    | Servo-Ansteuerung, wird nur intern verwendet
+| Timer 1 |	16bit |                     | Motor PWM
+| Timer 2 |	8bit  | (RTC wäre möglich)  |   |	
+| Timer 3 |	16bit |                     |		
 | Timer 4 |	16bit |	nur intern verwendbar |	Servo-Ansteuerung
 | Timer 5 |	16bit |	nur intern verwendbar |	Intervallsteuerung 
 
