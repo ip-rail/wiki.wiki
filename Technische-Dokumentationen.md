@@ -36,7 +36,7 @@
 * Download
 
 ## [Lok Software Raspberry Pi] (https://github.com/ip-rail/raspi-loco-server)
-* Download
+* [Installation am Raspberry Pi] (https://github.com/ip-rail/raspi-loco-server#installation-am-raspi)
 
 ## [Steuerung Android] (https://github.com/ip-rail/WBcontrolAndroid)
 * [Download] (https://github.com/ip-rail/WBcontrolAndroid/releases/latest)
