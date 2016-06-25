@@ -45,4 +45,4 @@
 
 ## Protokolle
 * [WBcontrol Protokoll] (Protokoll-WBcontrol)
-* [WLAN-DL Protokoll] (WLAN-DL-Protokoll) (wird nicht weiter verwendet)
+* [WLAN-DL Protokoll] (WLAN-DL-Protokoll) (aus WLANCroc-Tagen - wird hier nicht weiter verwendet)
