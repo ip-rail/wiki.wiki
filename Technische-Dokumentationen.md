@@ -38,9 +38,11 @@
 ## [Lok Software Raspberry Pi] (https://github.com/ip-rail/raspi-loco-server)
 * Download
 
-## Steuerung Android
-* Download
+## [Steuerung Android] (https://github.com/ip-rail/WBcontrolAndroid)
+* [Download] (https://github.com/ip-rail/WBcontrolAndroid/releases/latest)
+* [Funktionen] (WBcontrol-Android-Programm-Doku)
 
 
 ## Protokolle
-* [[WLAN-DL Protokoll|WLAN-DL-Protokoll]]
+* [WBcontrol Protokoll] (Protokoll-WBcontrol)
+* [WLAN-DL Protokoll] (WLAN-DL-Protokoll) (wird nicht weiter verwendet)
